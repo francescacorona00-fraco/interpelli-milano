@@ -94,11 +94,17 @@ Negli avvisi i codici si scrivono in vari modi: A-60, A060, A60, AM01 (medie), A
 - `dati/ultimo_giro.txt` – resoconto dell'ultimo giro del segugio (solo sul Mac)
 - `dati/nuovi_per_te.json` – gli avvisi nuovi per le sue classi dell'ultimo giro
 - `.github/workflows/giro-quotidiano.yml` – il giro automatico di ogni mattina
+- `cloudflare/_worker.js` + `pubblica-indirizzo.sh` – l'indirizzo interpelli-milano.pages.dev
 - `.gitignore` – cosa NON va su GitHub (.venv, file grande del Ministero, bacheca.html)
 - `README.md` – presentazione del progetto su GitHub
 
 ## Online (Fase 4, dal 22/12/2026)
-- Bacheca: https://francescacorona00-fraco.github.io/interpelli-milano/
+- Bacheca: **https://interpelli-milano.pages.dev** (indirizzo suo, dal 22/12/2026)
+  - È un piccolo programma su Cloudflare Pages (`cloudflare/_worker.js`) che mostra la bacheca
+    di GitHub Pages con il nuovo indirizzo: si aggiorna da sola insieme al giro di ogni mattina
+    (al massimo 5 minuti di ritardo), senza chiavi né passaggi in più.
+  - Per rimetterlo online dopo una modifica a `_worker.js`: `./pubblica-indirizzo.sh`
+- Indirizzo "tecnico" (dove GitHub crea la bacheca, resta attivo): https://francescacorona00-fraco.github.io/interpelli-milano/
 - Repository (pubblica): https://github.com/francescacorona00-fraco/interpelli-milano
   sull'account personale `francescacorona00-fraco` (non nell'organizzazione del portfolio)
 - Ogni mattina alle 6:00 (7:00 d'estate) GitHub Actions lancia il segugio, rifà la
