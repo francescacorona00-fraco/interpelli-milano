@@ -1,0 +1,326 @@
+codice,nome,sito,risponde,indirizzo_finale,piattaforma,parola_interpello
+MIIS059003,B. Oriani G. Mazzini,https://www.orianimazzini.gov.it,no,,,no
+MIIS03900T,B. Russell,https://www.iis-russell.edu.it,si,https://iis-russell.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIS00400V,C. Cattaneo,https://www.iiscattaneomilano.edu.it,si,https://iiscattaneomilano.edu.it/,Axios; WordPress (tema scuole),no
+MIIS05100C,C. Varalli,https://www.iisvaralli.edu.it,si,https://www.iisvaralli.edu.it,Axios; WordPress (tema scuole),no
+MIIS079008,Caterina Da Siena,https://www.iiscaterinadasiena.edu.it/pvw/app/default/pvw_sito.php?sede_codice=miip0011,si,https://www.iiscaterinadasiena.edu.it/,Spaggiari,no
+MIVC01000Q,Convitto Nazionale Longone,,no,,,no
+MIIS101008,E. Torricelli,https://www.torricellimi.gov.it,no,,,no
+MIVE01000P,Educandato Setti Carraro Dalla Chiesa,https://setticarraro.edu.it,si,https://setticarraro.edu.it,Spaggiari; WordPress (tema scuole),no
+MIIS04300D,F. Besta,https://www.fbesta.edu.it,si,https://fbesta.edu.it/,Argo; Spaggiari; WordPress (tema scuole),no
+MIIS07200D,F. Severi - C. Correnti,https://www.severi-correnti.gov.it,no,,,no
+MIIS023008,G. Cardano,https://www.iiscardano.edu.it,si,https://www.iiscardano.edu.it,Spaggiari,si
+MIIS07700L,G. Galilei,https://www.galilux.edu.it,si,https://www.galilux.edu.it,Spaggiari; Axios,no
+MIIS082004,G. Giorgi,https://www.giorgimi.edu.it,si,https://giorgimi.edu.it/,Axios; WordPress (tema scuole),no
+MIIS038002,G. L. Lagrange,https://www.iislagrange.edu.it,si,https://www.iislagrange.edu.it,Spaggiari,si
+MIIC8FY00N,"I.C . ""Nazario Sauro""",https://www.icnazariosauro.edu.it,si,https://icnazariosauro.edu.it/,Axios; WordPress (tema scuole),si
+MIIC8FV006,I.C Di Via Palmieri,https://www.icviapalmieri.edu.it,si,https://icviapalmieri.edu.it/,Axios; WordPress (tema scuole),no
+MIIC8D3009,I.C. A. Scarpa,https://www.icscarpa.edu.it,si,https://www.icscarpa.edu.it,Argo; WordPress (tema scuole),si
+MIIC8FP00T,I.C. Ermanno Olmi,https://www.icmaffucci.edu.it,si,https://icsolmi.edu.it/,Axios; WordPress (tema scuole),si
+MIIC8DD005,I.C. Francesco Cappelli,https://icgiacosa.edu.it,no,,,no
+MIIC8FU00A,I.C. Guido Galli,https://www.icguidogalli.edu.it,si,https://www.icguidogalli.edu.it,Argo; WordPress (tema scuole),no
+MIIC8DQ00C,I.C. Locatelli-Quasimodo,https://www.icslocatelli-quasimodo.edu.it,si,https://www.icslocatelli-quasimodo.edu.it,Spaggiari; WordPress (tema scuole),si
+MIIC8C7002,I.C. Luciano Manara,https://www.istitutolucianomanara.edu.it,si,https://www.istitutolucianomanara.edu.it,Axios; WordPress (tema scuole),si
+MIIC823004,I.C. Marcello Candia,https://www.icmarcellocandia.edu.it,si,https://www.icmarcellocandia.edu.it,Argo; WordPress (tema scuole),no
+MIIC8FT00E,I.C. P.Zza L. Da Vinci,https://www.icpiazzaleonardodavinci.edu.it,si,https://www.icpiazzaleonardodavinci.edu.it,Spaggiari; Axios; Nuvola / Madisoft; WordPress (tema scuole),si
+MIIC8FZ00D,I.C. Umberto Eco,https://icsumbertoeco.edu.it,si,https://icsumbertoeco.edu.it,Axios; WordPress (tema scuole),no
+MIIC8FW002,I.C. Via Arcadia,https://www.arcadia.gov.it,no,,,no
+MIIC8DW00R,I.C. Via De Andreis,https://www.icdeandreismilano.edu.it,si,https://www.icdeandreismilano.edu.it,Axios; WordPress (tema scuole),si
+MIIC8FS00P,I.C. Via Della Commenda,https://www.icscommenda.edu.it,si,https://www.icscommenda.edu.it,Axios; WordPress (tema scuole),no
+MIIC8F0003,I.C. Via Gattamelata,https://www.icsgattamelata.edu.it,si,https://www.icsgattamelata.edu.it,Porte Aperte sul Web; Axios; WordPress (tema scuole),no
+MIIC8F200P,I.C. Via Linneo,https://www.icvialinneo.edu.it,si,https://www.icvialinneo.edu.it,Spaggiari,si
+MIIC8D4005,I.C. Via Maniago,https://www.icviamaniago.edu.it/italiapa,no,,,no
+MIIC8FX00T,I.C. Via Moise' Loria,https://www.icsmoiseloria.edu.it,si,https://www.icsmoiseloria.edu.it,Spaggiari,si
+MIRH010009,I.P. - A. Vespucci,https://www.ipsarvespucci.edu.it,si,https://www.ipsarvespucci.edu.it,Spaggiari,no
+MIRH02000X,I.P. - C. Porta,https://www.carloportamilano.edu.it,si,https://www.carloportamilano.edu.it,Spaggiari; Joomla,no
+MIRC300004,I.P. - V. Kandinsky,https://www.iskandinsky.edu.it,si,https://www.iskandinsky.edu.it,Spaggiari,no
+MIIC8CE00A,"Ic ""G. Pascoli""",https://www.icspascoli-mi.edu.it,si,https://icspascoli-mi.edu.it/,Axios; WordPress (tema scuole),si
+MIIC80900T,Ic - Morante - Filzi,https://www.icselsamorante.edu.it,no,,,no
+MIIC8BB008,Ic A. Diaz,https://www.icsdiaz.gov.it,no,,,no
+MIIC8B600G,Ic A. Stoppani,https://www.icstoppani.edu.it,si,https://www.icstoppani.edu.it,Spaggiari,no
+MIIC8C6006,Ic Alda Merini,https://www.icsaldamerini.edu.it,si,https://www.icsaldamerini.edu.it,Spaggiari,no
+MIIC8DG00L,Ic Arbe Zara,https://www.icarbezara.gov.it,no,,,no
+MIIC8C1003,Ic Borsi,https://www.istitutocomprensivoborsi.edu.it,si,https://www.istitutocomprensivoborsi.edu.it,Spaggiari,si
+MIIC82000L,Ic Bruno Munari,https://www.icbrunomunari.edu.it,si,https://www.icbrunomunari.edu.it,Axios; WordPress (tema scuole),si
+MIIC8CF006,Ic C. Cantu',https://www.icscantu.edu.it,si,https://www.icscantu.edu.it,Axios; WordPress (tema scuole),si
+MIIC815005,Ic Cardarelli Massaua,https://cardarelli-massaua.edu.it,si,https://cardarelli-massaua.edu.it,Axios; WordPress (tema scuole),si
+MIIC814009,Ic Cavalieri,https://www.iccavalieri.gov.it,no,,,no
+MIIC8CH00T,Ic Confalonieri,https://www.istitutoconfalonieri.gov.it,no,,,no
+MIIC8CS002,Ic Don Orione,https://www.icsdonorione.edu.it,si,https://www.icsdonorione.edu.it,Axios; WordPress (tema scuole),si
+MIIC8F100V,Ic F. S. Cabrini,https://www.icscabrini.edu.it,si,https://www.icscabrini.edu.it,Spaggiari,si
+MIIC8DV001,Ic Franceschi,https://www.icsfranceschi.edu.it,si,https://www.icsfranceschi.edu.it,Spaggiari; WordPress (tema scuole),si
+MIIC8CY00P,Ic G. Capponi,https://www.icscapponi.edu.it,si,https://icscapponi.edu.it/,Spaggiari,no
+MIIC8GH008,Ic G.B. Perasso,https://www.icperasso.edu.it,si,https://icperasso.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC82400X,Ic Giusti - D'Assisi,https://www.icgiusti.edu.it,si,https://www.icgiusti.edu.it,Spaggiari,si
+MIIC81900C,Ic I. Calvino,https://www.icsitalocalvino.gov.it,no,,,no
+MIIC8D000T,Ic Iqbal Masih,https://www.icsiqbalmasih.edu.it,si,https://www.icsiqbalmasih.edu.it,Spaggiari,si
+MIIC8CB00V,Ic Jacopo Barozzi,https://www.icsbarozzi.gov.it,no,,,no
+MIIC8C400E,Ic L.Cadorna,https://www.istitutocadorna.edu.it,si,https://www.istitutocadorna.edu.it,Spaggiari,si
+MIIC8DA00N,Ic Leone Tolstoj,https://www.icstolstoj.edu.it,si,https://icstolstoj.edu.it/,Axios; WordPress (tema scuole),no
+MIIC8B400X,Ic Luigi Galvani,https://www.icgalvani.edu.it,si,https://icgalvani.edu.it/,Axios; WordPress (tema scuole),si
+MIIC8AN00D,Ic M.Teresa Di Calcutta,https://www.mtcalcutta.eu,si,http://www.mtcalcutta.eu,Joomla,no
+MIIC8BD00X,Ic Milano Spiga,https://www.iscsmilanospiga.edu.it,si,https://www.iscsmilanospiga.edu.it,Spaggiari,no
+MIIC8B9003,Ic Morosini Manara,https://www.icmorosinimanara.edu.it,si,https://icmorosinimanara.edu.it/,Spaggiari; WordPress (tema scuole),si
+MIIC8CZ00E,Ic Narcisi,https://www.istitutonarcisi.edu.it,si,https://www.istitutonarcisi.edu.it,Axios; WordPress (tema scuole),si
+MIIC8CD00E,Ic P. Thouar E L. Gonzaga,https://www.thouargonzaga.edu.it,si,https://thouargonzaga.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8CV007,Ic Paolo E Larissa Pini,https://www.icspini.net,si,https://www.icspini.net,,no
+MIIC8DR008,Ic Pasquale Sottocorno,https://icsottocorno.edu.it,si,https://icsottocorno.edu.it,Axios,no
+MIIC8B700B,Ic Pisacane E Poerio,https://www.icpisacanepoerio.edu.it,si,https://www.icpisacanepoerio.edu.it,Spaggiari,no
+MIIC8DS00D,Ic Primo Levi,https://icsprimolevi.edu.it,si,https://icsprimolevi.edu.it,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8CW003,Ic Q.Di Vona-Tito Speri,https://www.divonasperi.edu.it,si,https://www.divonasperi.edu.it,Axios; WordPress (tema scuole),no
+MIIC8DU005,Ic R. Pezzani,https://www.icpezzani.edu.it,no,,,no
+MIIC8C300P,Ic Riccardo Massa,https://www.icriccardomassa.edu.it,si,https://www.icriccardomassa.edu.it,Axios; WordPress (tema scuole),si
+MIIC8D100N,Ic Rinnovata Pizzigoni,https://www.scuolarinnovata.it,si,https://www.scuolarinnovata.it,WordPress (tema scuole),no
+MIIC8DY00C,Ic S.Ambrogio,https://www.comprensivosantambrogio.edu.it,si,https://www.comprensivosantambrogio.edu.it,Axios; WordPress (tema scuole),si
+MIIC8C500A,Ic S.Giuseppe Calasanzio,https://calasanzio.edu.it,si,https://calasanzio.edu.it,Axios; WordPress (tema scuole),si
+MIIC8DF00R,Ic Sandro Pertini,https://www.icpertinimilano.gov.it,no,,,no
+MIIC81700R,Ic Simona Giorgi,https://www.icsgiorgi.edu.it,si,https://icsgiorgi.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8CR006,Ic Sorelle Agazzi,https://www.icsorelleagazzi.edu.it,si,https://www.icsorelleagazzi.edu.it,Spaggiari; WordPress (tema scuole),si
+MIIC8B8007,Ic Tommaso Grossi,https://www.icgrossimilano.edu.it,si,https://www.icgrossimilano.edu.it,Argo; WordPress (tema scuole),si
+MIIC8AF001,Ic Trilussa,https://ictrilussa.edu.it,si,https://ictrilussa.edu.it,Axios; WordPress (tema scuole),si
+MIIC8D200D,Ic Via Console Marcello,https://www.consolemarcello.edu.it,si,https://www.consolemarcello.edu.it,Axios; WordPress (tema scuole),si
+MIIC8CG002,Ic Via Scialoia,https://www.icscialoia.edu.it,si,https://www.icscialoia.edu.it,Spaggiari; WordPress (tema scuole),no
+MIIC8AG00R,Ic Via Val Lagarina,https://www.icsviavallagarina.edu.it,si,https://icsviavallagarina.edu.it/,Spaggiari; Axios,no
+MIIC8CT00T,Ic Vittorio Locchi,https://www.comprensivolocchi.edu.it,si,https://comprensivolocchi.edu.it/,Axios; WordPress (tema scuole),si
+MIIC8DZ008,Ic. Ilaria Alpi,https://www.icilariaalpi.edu.it,si,https://icilariaalpi.edu.it/,Axios; WordPress (tema scuole),no
+MIIS107007,"Iis ""B. Cavalieri- D. Marignoni""",https://www.cavalierimarignoni.it,si,https://www.cavalierimarignoni.it,Spaggiari; WordPress (tema scuole),si
+MIIS074005,Iis Marelli Dudovich,https://www.marellidudovich.edu.it,si,https://www.marellidudovich.edu.it,Spaggiari; WordPress (tema scuole),no
+MIIC8DE001,Ist. Omnicomprensivo Musicale,https://www.ioms.edu.it,si,https://www.ioms.edu.it,Spaggiari; WordPress (tema scuole),no
+MITF19000B,Istituto Tecnico E Liceo - A. Steiner,https://www.itsosmilano.edu.it,si,https://www.itsosmilano.edu.it,Spaggiari; WordPress (tema scuole),si
+MITF290008,Istituto Tecnico E Liceo - E. Conti,https://www.ettoreconti.edu.it,no,,,no
+MITF11000E,Istituto Tecnico E Liceo - E. Molinari,https://www.istitutomolinari.edu.it,si,https://www.istitutomolinari.edu.it,Spaggiari,si
+MITE01000V,Istituto Tecnico E Liceo - G. Natta,https://www.iis-natta-milano.edu.it,si,https://www.iis-natta-milano.edu.it,Argo; WordPress (tema scuole),si
+MITN03000E,Istituto Tecnico E Liceo -A. Gentileschi,https://www.gentileschi.edu.it,si,https://www.gentileschi.edu.it,Joomla,no
+MITF070009,Istituto Tecnico E Liceo -G. Feltrinelli,https://www.itisfeltrinelli.edu.it,si,https://www.itisfeltrinelli.edu.it,Spaggiari,no
+MITN02000X,Istituto Tecnico E Liceo-P. P. Pasolini,https://www.itspasolini.edu.it,si,https://itspasolini.edu.it/,Spaggiari,si
+MIIS017001,J. C. Maxwell,https://www.maxwell.edu.it,si,https://www.maxwell.edu.it,Axios; WordPress (tema scuole),no
+MISL03000N,L. Artistico - U. Boccioni,https://www.liceoartisticoboccioni.edu.it,si,https://www.liceoartisticoboccioni.edu.it,Axios,no
+MIPC01000C,L. Classico - A. Manzoni,https://www.liceoclassicomanzoni.edu.it,si,https://liceoclassicomanzoni.edu.it/,Spaggiari; Axios; WordPress (tema scuole),no
+MIPC170001,L. Classico - G Parini,https://www.liceoparini.edu.it,si,https://liceoparini.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIPC05000V,L. Classico - G. Berchet,https://liceoberchet.edu.it,si,https://liceoberchet.edu.it,Spaggiari; WordPress (tema scuole),si
+MIPC03000N,L. Classico - G. Carducci,https://www.liceoclassicocarducci.edu.it,si,https://www.liceoclassicocarducci.edu.it,Spaggiari; WordPress (tema scuole),no
+MIIS02600Q,L. Cremona,https://www.iiscremona.edu.it,si,https://www.iiscremona.edu.it,Spaggiari,si
+MIIS05400X,L. Galvani,https://www.iisgalvanimi.edu.it,si,https://iisgalvanimi.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIPS01000G,L. Scientifico - A. Einstein,https://www.liceoeinsteinmilano.edu.it,si,https://liceoeinsteinmilano.edu.it/,Spaggiari; Axios,si
+MIPS08000T,L. Scientifico - A. Volta,https://www.liceovolta.edu.it,si,https://www.liceovolta.edu.it,Spaggiari,si
+MIPS18000P,L. Scientifico - E. Vittorini,https://www.eliovittorini.edu.it,si,https://www.eliovittorini.edu.it,Nuvola / Madisoft; WordPress (tema scuole),no
+MIPS03000R,L. Scientifico - L. Da Vinci,https://www.liceoleonardomi.edu.it,si,https://www.liceoleonardomi.edu.it,Argo; WordPress (tema scuole),no
+MIPS15000V,L. Scientifico - P. Bottoni,https://www.liceobottoni.edu.it,si,https://www.liceobottoni.edu.it,Spaggiari,no
+MIPS37000T,L. Scientifico - R.Donatelli-B.Pascal,https://www.liceodonatellipascal.edu.it,si,https://www.liceodonatellipascal.edu.it,Spaggiari,no
+MIIS09400A,L. V. Bertarelli - Ferraris,https://www.bertarelliferraris.edu.it,si,https://www.bertarelliferraris.edu.it,Spaggiari,no
+MIPC040008,L.Classico - C. Beccaria,https://www.liceobeccaria.edu.it,si,https://www.liceobeccaria.edu.it,Spaggiari,no
+MIPM11000D,Liceo - C. Tenca,https://www.liceotenca.edu.it,si,https://www.liceotenca.edu.it,Porte Aperte sul Web; Axios,si
+MIPS67000C,Liceo - Convitto Longone,https://www.convittolongone.edu.it,si,https://www.convittolongone.edu.it,Axios; WordPress (tema scuole); Joomla,si
+MIPC110009,Liceo - E. Setti Carraro Dalla Chiesa,https://setticarraro.edu.it,si,https://setticarraro.edu.it,Spaggiari; WordPress (tema scuole),no
+MIPM03000T,Liceo - G. Agnesi,https://www.liceoagnesimilano.edu.it/new_site,si,https://liceoagnesimilano.edu.it/,WordPress (tema scuole),no
+MIPS16000D,Liceo - G.Marconi,https://www.marconionline.edu.it,si,https://www.marconionline.edu.it,Argo; WordPress (tema scuole),no
+MIPC20000G,Liceo - Tito Livio,https://www.titolivio.edu.it,si,https://www.titolivio.edu.it,Spaggiari,no
+MIPM050003,Liceo - Virgilio,https://www.liceovirgiliomilano.edu.it,si,https://www.liceovirgiliomilano.edu.it,Axios; WordPress (tema scuole),si
+MISL01000C,Liceo Artistico - Brera,https://www.liceoartisticodibrera.edu.it,si,https://www.liceoartisticodibrera.edu.it,Spaggiari; WordPress (tema scuole),no
+MISL020003,Liceo Artistico Caravaggio,https://www.liceocaravaggio.edu.it,si,https://liceocaravaggio.edu.it/,Axios; WordPress (tema scuole),no
+MIPS61000R,"Liceo Musicale E Coreutico ""G. Verdi""",https://www.ioms.edu.it,si,https://www.ioms.edu.it,Spaggiari; WordPress (tema scuole),no
+MIPS070007,Liceo Scientifico - Vittorio Veneto,https://www.liceovittorioveneto.it,no,,,no
+MIIS09300E,M. Curie - P. Sraffa,https://www.iiscuriesraffa.it,si,https://www.iiscuriesraffa.edu.it/,Argo; WordPress (tema scuole),no
+MIIS05700B,N. Moreschi,https://www.istitutomoreschi.edu.it,si,https://istitutomoreschi.edu.it/,Spaggiari; WordPress (tema scuole),si
+MIIS081008,P. Verri,https://www.verri.edu.it,si,https://www.verri.edu.it,Axios; WordPress (tema scuole),si
+MIIS058007,Paolo Frisi,https://www.iisfrisi.gov.it,no,,,no
+MIIS02200C,S. Allende,https://www.allende-custodi.it,si,https://allende-custodi.it/,Joomla,no
+MIIS09900D,Schiaparelli-Gramsci,https://www.schiaparelligramsci.edu.it,si,https://www.schiaparelligramsci.edu.it,Axios; WordPress (tema scuole),no
+MIMM01900D,Sec.I Gr S.Carraro Dalla Chiesa,https://setticarraro.edu.it,si,https://setticarraro.edu.it,Spaggiari; WordPress (tema scuole),no
+MIMM023005,Secon. I Gr. Convitto Longone,https://www.convittolongone.edu.it,si,https://www.convittolongone.edu.it,Axios; WordPress (tema scuole); Joomla,si
+MIMM11300B,"Sms Vivaio ""Per Ciechi""",https://www.scuolavivaio.edu.it,si,https://scuolavivaio.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIS03600A,V. F. Pareto,https://www.iispareto.it,si,https://www.iispareto.it,Spaggiari; WordPress (tema scuole),no
+MIIS01400D,E. Alessandrini,https://iisalessandrini.edu.it,si,https://iisalessandrini.edu.it,Axios,no
+MIIC8E8003,I.C. Aldo Moro,https://www.aldomoroabbiategrasso.it,si,https://www.aldomoroabbiategrasso.it,Spaggiari,no
+MIIC8E7007,I.C. Tiziano Terzani,https://icterzani.edu.it,si,https://icterzani.edu.it,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8E900V,I.C. Via Palestro,https://www.icviapalestroabbiategrasso.edu.it,si,https://icviapalestroabbiategrasso.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIS003003,V. Bachelet,https://www.iisbachelet.it,si,https://iisbachelet.edu.it/,Spaggiari; Nuvola / Madisoft,no
+MIIC84000T,Ist. Omnicomprensivo Europeo,https://www.omnicomprensivoeuropeo.edu.it,si,https://www.omnicomprensivoeuropeo.edu.it,Spaggiari,no
+MIPS580006,Liceo D'Arconate E D'Europa,https://www.omnicomprensivoeuropeo.edu.it,si,https://www.omnicomprensivoeuropeo.edu.it,Spaggiari,no
+MIIC8EC00X,Ic Don Gnocchi,https://www.icaresegelsi.edu.it,no,,,no
+MIIC8EB004,Ic Europa Unita,https://www.iceuropaunita.edu.it,si,https://www.iceuropaunita.edu.it,Axios; WordPress (tema scuole),si
+MIPS340002,Liceo - G.Falcone P. Borsellino,https://www.liceofalcbors.edu.it,si,https://www.liceofalcbors.edu.it,Axios; WordPress (tema scuole),si
+MIIC860003,Ic S.Pellico,https://www.icspellico.gov.it,no,,,no
+MIIC886007,Ic Margherita Hack,https://www.icmargheritahackassago.edu.it,si,https://www.icmargheritahackassago.edu.it,Axios; Nuvola / Madisoft; WordPress (tema scuole),si
+MIIC8A900C,Ic Gianni Rodari,https://www.icrodaribaranzate.edu.it,si,https://www.icrodaribaranzate.edu.it,Axios; WordPress (tema scuole),si
+MIIC86700T,Ic Giorgio Perlasca,https://www.icsperlasca.edu.it,si,https://www.icsperlasca.edu.it,Axios; WordPress (tema scuole),si
+MIIC88400G,Ic Basiglio,https://www.icbasiglio.edu.it,si,https://icbasiglio.edu.it/,Axios,no
+MIIC8FE006,Istituto Comprensivo Di Binasco,https://www.istitutocomprensivobinasco.edu.it,si,https://www.istitutocomprensivobinasco.edu.it,Axios; WordPress (tema scuole),si
+MIIC8EE00G,I.C. Montessori,https://www.icmontessori.edu.it,si,https://www.icmontessori.edu.it,Axios; WordPress (tema scuole),si
+MIIC8A800L,I.C. Rita Levi-Montalcini,https://www.icbrianza.edu.it,no,,,no
+MIIC8ED00Q,Ic A. Rosmini,https://www.icrosmini.gov.it,no,,,no
+MITD330007,Liceo E Istituto Tecnico - P. Levi,https://primolevibollate.edu.it,si,https://primolevibollate.edu.it,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MITD450009,Liceo E Istituto Tecnico-E. Da Rotterdam,https://www.itcserasmo.it,si,https://www.itcserasmo.it,Spaggiari; WordPress (tema scuole),si
+MIIC8GE00R,I.C. Via Don Sturzo,https://www.icbressoviadonsturzo.gov.it,no,,,no
+MIIC8GF00L,Ic Don Pino Puglisi,https://www.icb.edu.it,si,https://www.icb.edu.it,Axios; WordPress (tema scuole),si
+MIIC8EF00B,Ic Padre Pino Puglisi,https://www.icspadrepinopuglisi.edu.it,si,https://www.icspadrepinopuglisi.edu.it/wordpress/,Axios; WordPress (tema scuole),si
+MIIC8EG007,Ic Rita Levi Montalcini,https://www.icrlmontalcini.edu.it,si,https://www.icrlmontalcini.edu.it,Axios; WordPress (tema scuole),si
+MIIC8BG00B,Ic Monte Grappa,https://www.icsbussero.edu.it,si,https://icsbussero.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8DL00N,Ic G. Tarra,https://www.icstarra.edu.it,si,https://icstarra.edu.it/,,si
+MIIC844005,Ic Aldo Moro,https://www.icscanegrate.edu.it,si,https://www.icscanegrate.edu.it,Axios,si
+MIIC8BJ003,Ic Di Carugate,https://www.comprensivocarugate.edu.it,no,,,no
+MIIC8CC00P,Ic Quintino Di Vona,https://www.icqdivona.edu.it,si,https://www.icqdivona.edu.it,Axios; WordPress (tema scuole),si
+MIIC8BH007,Ics Giovanni Falcone,https://iccassina.edu.it,si,https://iccassina.edu.it,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIS01200T,G. Torno,https://www.istitutotorno.edu.it,si,https://www.istitutotorno.edu.it,Argo; WordPress (tema scuole),si
+MIIC837002,Ic G. Falcone E P. Borsellino,https://www.icscastano.gov.it,no,,,no
+MIIC8E500G,I.C. Rita Levi Montalcini,https://www.icmontalcinicernusco.edu.it,si,https://www.icmontalcinicernusco.edu.it,Spaggiari,si
+MIIC8E400Q,Ic Margherita Hack,https://www.icscernusco.edu.it,si,https://www.icscernusco.edu.it,Spaggiari; Axios,si
+MITD400008,Istituto Tecnico E Liceo - M. Curie,https://www.itsos-mariecurie.edu.it,si,https://www.itsos-mariecurie.edu.it,Spaggiari,si
+MIIC84700L,Ic A. Strobino,https://www.scuoledicerro.edu.it,si,https://www.scuoledicerro.edu.it,Spaggiari,si
+MIIC8ES004,Ic E. Alessandrini,https://www.icsalessandrinicesanob.edu.it,si,https://www.icsalessandrinicesanob.edu.it,Axios; WordPress (tema scuole),si
+MIIC8ET00X,Ic Leonardo Da Vinci,https://www.icsdavinci.edu.it,si,https://www.icsdavinci.edu.it,Axios; WordPress (tema scuole),si
+MIIC8BA00C,Ic Giovanni Xxiii,https://www.scuolacesate.edu.it,no,,,no
+MIIS02800B,E. Montale,https://www.iismontale.edu.it,si,https://www.iismontale.edu.it,Spaggiari,si
+MIIS00100B,G. Casiraghi,https://www.liceocasiraghi.edu.it,si,https://www.liceocasiraghi.edu.it,Argo; WordPress (tema scuole),si
+MIIC82500Q,Ic Balilla Paganelli,https://isc-paganelli.sitiscuole.it,si,http://inpubblicazione.sitiscuole.it/,Nuvola / Madisoft,no
+MIIC8AQ005,Ic Carlo E. Buscaglia,https://www.icbuscaglia.gov.it,no,,,no
+MIIC8AR001,Ic G. Garibaldi,https://iscgaribaldi.gov.it,no,,,no
+MIIC8AP009,Ic Piazza Costa,https://www.comprensivocosta.edu.it,si,https://www.comprensivocosta.edu.it,Porte Aperte sul Web; Axios,no
+MIIC8AS00R,Ic R. Zandonai,https://www.icszandonai.edu.it,si,https://www.icszandonai.edu.it,Axios; WordPress (tema scuole),si
+MITF270003,Istituto Tecnico E Liceo - Cartesio,https://www.cartesio.edu.it,si,https://www.cartesio.edu.it,Spaggiari,no
+MIIC86900D,Ic Erasmo Da Rotterdam,https://icserasmo.edu.it,si,https://icserasmo.edu.it,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8EH003,Ic Alessandro Volta,https://www.scuolavolta.edu.it,si,https://www.scuolavolta.edu.it,Spaggiari; WordPress (tema scuole),no
+MIIC8AU00C,Ic Iv E. Montale,https://www.icsmontale.edu.it,si,https://www.icsmontale.edu.it,Axios; WordPress (tema scuole),si
+MIIC822008,Ic Manzoni Ad Ordinam. Musicale,https://icmanzoni.edu.it,si,https://icmanzoni.edu.it,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8EJ008,Ic Viale Lombardia,https://www.icvialelombardiacologno.edu.it,si,https://www.icvialelombardiacologno.edu.it,Spaggiari,si
+MIIS02700G,Leonardo Da Vinci,https://www.istitutoleonardodavinci.edu.it,si,https://www.istitutoleonardodavinci.edu.it,Axios; WordPress (tema scuole),si
+MIIC85600B,Ic Aldo Moro,https://www.icscorbetta.gov.it,no,,,no
+MIIC8AW00T,Ic A. Manzoni,https://www.icmanzonicormano.edu.it,si,https://www.icmanzonicormano.edu.it,Axios; WordPress (tema scuole),si
+MIIC8EN00G,Ic Xxv Aprile,https://www.ic25aprilecormano.it,no,,,no
+MIIC8FL00E,I.C. Via Iv Novembre,https://www.icsvia4novembre.edu.it,si,https://www.icsvia4novembre.edu.it,Spaggiari,si
+MIIC8FK00P,I.C. Via L. Da Vinci,https://www.icsviadavinci.edu.it,si,https://www.icsviadavinci.edu.it,Axios; WordPress (tema scuole),si
+MIIS096002,G. Falcone - A. Righi,https://www.iisfalcone-righi.edu.it,si,https://www.iisfalcone-righi.edu.it,Axios; WordPress (tema scuole),si
+MIIC88800V,Ic Buonarroti,https://www.icbuonarroti.gov.it,no,,,no
+MIIC88900P,Ic Copernico,https://www.icscopernico.edu.it,si,https://www.icscopernico.edu.it,Nuvola / Madisoft; WordPress (tema scuole),si
+MIIC887003,Ic Galilei,https://www.icgalileicorsico.gov.it,no,,,no
+MIPS26000A,Liceo - G. B. Vico,https://www.liceovico.edu.it,si,https://www.liceovico.edu.it,Axios; WordPress (tema scuole),no
+MIIC83800T,Rita Levi Montalcini,https://www.istitutocomprensivocuggiono.gov.it,no,,,no
+MIIC8AY00D,Giovanni Xxiii,https://www.icgio23.edu.it,si,https://icgio23.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8AX00N,Ic E. Fermi,https://www.icfermicusano.edu.it,si,https://icfermicusano.edu.it/,Axios; WordPress (tema scuole),si
+MIIC874001,Ic Leonardo Da Vinci,https://comprensivogaggiano.edu.it,no,,,no
+MIIS011002,B. Russell,https://www.russell-fontana.edu.it,si,https://www.russell-fontana.edu.it,Axios; WordPress (tema scuole),si
+MIIC8EK004,I.C. Karol Wojtyla,https://www.icwojtylagarbagnate.edu.it,si,https://www.icwojtylagarbagnate.edu.it,Axios; WordPress (tema scuole),si
+MIIC8EL00X,Ic Futura,https://www.icfutura.edu.it,si,https://www.icfutura.edu.it,Axios; WordPress (tema scuole),si
+MIIC8A6001,I.C. Alda Faip0',https://www.icgessate.edu.it,si,https://icgessate.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIS10300X,Argentia-Majorana,https://www.istitutoargentia.edu.it,no,,,no
+MIIC8E600B,I.C. Molino Vecchio,https://www.scuolamolinovecchio.gov.it,no,,,no
+MIIC8BF00G,Ic Rita Levi Montalcini,https://www.icmontalcinigorgonzola.edu.it,si,https://icmontalcinigorgonzola.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MITF21000B,Istituto Tecnico E Liceo - G. Marconi,https://www.marconigorgonzola.edu.it,no,,,no
+MIIS016005,I.I.S. Di Inveruno,https://www.iisinveruno.edu.it,si,https://www.iisinveruno.edu.it,Spaggiari,si
+MIIC8CA003,Ic Di Inzago,https://www.icinzago.edu.it,si,https://www.icinzago.edu.it,Spaggiari,no
+MIIS061003,M. Bellisario,https://www.iisbellisario.edu.it,si,https://www.iisbellisario.edu.it,Axios; WordPress (tema scuole),no
+MIIC88200X,Ic A. Benedetti Michelangeli,https://www.iclacchiarella.edu.it,no,,,no
+MIIC8BE00Q,Ic Di Via Cairoli,https://www.icscairoli.edu.it,si,https://icscairoli.edu.it/,Axios; WordPress (tema scuole),si
+MIIC8BC004,Ic Via Lamarmora,https://www.iclamarmoralainate.edu.it,si,https://www.iclamarmoralainate.edu.it,Axios; WordPress (tema scuole),si
+MIIS09700T,A. Bernocchi,https://www.isisbernocchi.edu.it,si,https://isisbernocchi.edu.it/,Spaggiari; Axios; WordPress (tema scuole),si
+MIIS044009,C. Dell'Acqua,https://www.isdellacqua.edu.it,si,https://www.isdellacqua.edu.it,Axios; WordPress (tema scuole),no
+MIIC8D9008,I.C. Bonvesin De La Riva,https://www.icsbonvesin.edu.it,si,https://www.icsbonvesin.edu.it,Axios,si
+MIIC852004,Ic A.Manzoni,https://www.icsmanzonilegnano.edu.it,si,https://icsmanzonilegnano.edu.it/,Axios,si
+MIIC8EA008,Ic Giosue' Carducci,https://www.iccarduccilegnano.edu.it,si,https://www.iccarduccilegnano.edu.it,Axios; WordPress (tema scuole),si
+MIIC85500G,Ic Via Dei Salici,https://www.icsviadeisalici.it,si,https://www.icsviadeisalici.edu.it/,Spaggiari,si
+MIPS13000N,Liceo - G. Galilei,https://www.liceogalileilegnano.edu.it,si,https://www.liceogalileilegnano.edu.it,Axios; WordPress (tema scuole),si
+MIIC88500B,Ic Don Milani Locate Di Triulzi,https://scuolalocate.edu.it,si,https://scuolalocate.edu.it,Axios,si
+MIIC8FQ00N,Ic Carlo Fontana,https://www.icscarlofontana.edu.it,si,https://icscarlofontana.edu.it/,Spaggiari; WordPress (tema scuole),si
+MIIC8FR00D,Ic Via Papa Giovanni Paolo Ii,https://www.icsviapapagiovannipaolo2.edu.it,si,https://icsviapapagiovannipaolo2.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIS09100V,L. Einaudi - L. Da Vinci,https://www.einaudimagenta.edu.it,si,https://einaudimagenta.edu.it/,,no
+MIPS25000Q,Liceo - D. Bramante,https://www.liceobramante.edu.it,si,https://liceobramante.edu.it/,Argo; WordPress (tema scuole),no
+MIPC140005,Liceo - S. Quasimodo,https://liceoquasimodo.gov.it,no,,,no
+MIIC84200D,Ic Ada Negri,https://icadanegri.edu.it,si,https://icadanegri.edu.it,Axios,si
+MIIC858003,Ic E. De Amicis,https://www.icmarcallo.edu.it,si,https://icmarcallo.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8CK007,Ic Basiano,https://www.icbasiano.edu.it,si,https://www.icbasiano.edu.it,Spaggiari; Axios,si
+MIIC8AV002,Ic Emanuela Loi,https://www.ic-emanuelaloi.edu.it,si,https://www.ic-emanuelaloi.edu.it,WordPress (tema scuole),si
+MIIC89800D,Ic G.Dezza,https://www.istitutodezza.edu.it,si,https://istitutodezza.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC89700N,Ic Paolo Frisi,https://www.icfrisimelegnano.edu.it,no,,,no
+MIIS02100L,V. Benini,https://www.istitutobenini.edu.it,si,https://www.istitutobenini.edu.it,Axios; WordPress (tema scuole),si
+MIIC8E300X,Ic G.Ungaretti,https://www.melzoscuole.edu.it,si,https://www.melzoscuole.edu.it,Porte Aperte sul Web; Spaggiari; Axios; WordPress (tema scuole),si
+MIIC8BM008,Ic Pietro Mascagni,https://www.scuolamascagni.gov.it,no,,,no
+MIPS210009,Liceo - G. Bruno,https://www.liceo-melzocassano.edu.it,si,https://www.liceo-melzocassano.edu.it,Axios; WordPress (tema scuole),si
+MIIC872009,Ic Ada Negri,https://www.icmottavisconti.it,no,,,no
+MIIC85300X,Ic Nerviano,https://www.viadeiboschi.gov.it,no,,,no
+MIIC8DB00D,Ic Don Milani,https://www.icsnovate.edu.it,si,https://www.icsnovate.edu.it,Axios; WordPress (tema scuole),si
+MIIC8BR00G,Ic Giovanni Testori,https://www.ictestori.edu.it,si,https://www.ictestori.edu.it,Spaggiari; Axios,si
+MIIC881004,Ic Noviglio-Casarile,https://www.icnovigliocasarile.edu.it,si,https://icnovigliocasarile.edu.it/,Axios; WordPress (tema scuole),si
+MIIC87700C,Ic Dante Alighieri,https://www.icopera.edu.it,si,https://icopera.edu.it/,Axios,si
+MIIC85400Q,Ic Duca D'Aosta,https://www.icossona.edu.it,si,https://www.icossona.edu.it,Axios; WordPress (tema scuole),si
+MIIS04100T,C. E. Gadda,https://www.iisgadda.edu.it,si,https://www.iisgadda.edu.it,Spaggiari,no
+MIIC8F300E,Ic De Marchi,https://www.icdemarchi.edu.it,si,https://icdemarchi.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8D800C,Ic Paderno Dugnano Via Manzoni,https://www.icpaderno.edu.it,si,https://icpaderno.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8D700L,Ic S. Allende,https://www.icsallendepaderno.it,si,https://icsallendepaderno.it/,Axios,no
+MIIC8FJ00V,Ic Teodoro Croci,https://www.icscroci.it,si,https://www.icscroci.edu.it/,Axios; WordPress (tema scuole),si
+MITD57000B,I.T. Econ. E Tecnol. - A. Maggiolini,https://www.itetmaggiolini.edu.it,no,,,no
+MIIC8FH00N,Ic Via Iv Novembre,https://www.icmanzoniparabiago.edu.it/index.php,si,https://www.icmanzoniparabiago.edu.it/,,no
+MIIC8FG00T,Ic Viale Legnano,https://www.icsvialelegnano.edu.it,si,https://www.icsvialelegnano.edu.it,Axios; WordPress (tema scuole),si
+MIPS290006,Liceo - C. Cavalleri,https://www.liceocavalleri.edu.it,si,https://liceocavalleri.edu.it/,Argo,no
+MIIC8A200N,Ic Eugenio Curiel,https://www.icecuriel.edu.it,si,https://www.icecuriel.edu.it,Spaggiari,si
+MIIC8BT007,Ic Di Pero,https://www.scuoledipero.edu.it,si,https://scuoledipero.edu.it/,Axios; WordPress (tema scuole),no
+MIIC8AB00N,Ic Fabrizio De Andre',https://www.icsdeandre.edu.it,si,https://www.icsdeandre.edu.it,Spaggiari,si
+MIIC899009,Ic R.L. Montalcini,https://www.icsmontalcini.it,no,,,no
+MIIC8A4009,Ic Daniela Mauro,https://www.icdanielamauro.edu.it,si,https://www.icdanielamauro.edu.it,Porte Aperte sul Web,si
+MIIC8D5001,Ic Via Viquarterio,https://www.icviquarterio.edu.it,si,https://www.icviquarterio.edu.it,Argo; WordPress (tema scuole),si
+MIIC8BL00C,I.C. Iqbal Masih,https://www.iciqbalmasihpioltello.edu.it,si,https://www.iciqbalmasihpioltello.edu.it,Spaggiari,si
+MIIC8FD00A,Ic Mattei - Di Vittorio,https://www.icmatteidivittorio.gov.it,no,,,no
+MIIS029007,N. Machiavelli,https://www.iismachiavelli.edu.it,si,https://www.iismachiavelli.edu.it,Spaggiari,si
+MIIC8BU003,Ic Paolo Neglia,https://www.icpaoloneglia.edu.it,si,https://www.icpaoloneglia.edu.it,Argo; Axios; WordPress (tema scuole),si
+MIIC8B500Q,Ic A.Manzoni,https://www.pozzuoloscuole.edu.it,si,https://www.pozzuoloscuole.edu.it,Axios; WordPress (tema scuole),si
+MIIC810002,Ic A. Rizzoli,https://www.icsrizzoli.edu.it,si,https://www.icsrizzoli.edu.it,Axios; WordPress (tema scuole),si
+MIIC849008,Ic A. Manzoni,https://www.manzonirescalda.edu.it,si,https://www.manzonirescalda.edu.it,Axios; WordPress (tema scuole),si
+MIIC851008,Ic D. Alighieri,https://www.alighierirescaldina.edu.it/wordpress,no,,,no
+MIIS08900V,G. Puecher - A. Olivetti,https://www.puecherolivetti.it,no,,,no
+MIIC8FN006,I.C. Anna Frank,https://www.icsannafrankrho.eu,no,,,no
+MIIC8GD001,I.C. Ezio Franceschini,https://www.icsfranceschini.edu.it,si,https://www.icsfranceschini.edu.it,Axios,si
+MIIC8FF002,I.C. Tommaso Grossi,https://www.icgrossirho.edu.it,si,https://www.icgrossirho.edu.it,Axios,si
+MITD52000A,I.T. Economico E Tecnologico- E. Mattei,https://www.matteirho.edu.it,si,https://matteirho.edu.it/,Axios; WordPress (tema scuole),si
+MITF13000Q,I.T. Tecnologico - S. Cannizzaro,https://www.itiscannizzaro.edu.it,si,https://www.itiscannizzaro.edu.it,Spaggiari,si
+MIIC8BV00L,Ic Fabrizio De Andre',https://www.icdeandrerho.edu.it,si,https://www.icdeandrerho.edu.it,Axios,si
+MIPS120003,Liceo - E. Majorana,https://www.liceomajoranarho.edu.it,si,https://www.liceomajoranarho.edu.it,Spaggiari,si
+MIPC13000E,Liceo Classico - C. Rebora,https://www.liceorebora.edu.it,si,https://www.liceorebora.edu.it,Axios,si
+MIIC87600L,Ic. Di Rosate,https://www.istitutocomprensivorosate.edu.it,si,https://istitutocomprensivorosate.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8FC00E,I.C. Barozzi Beltrami,https://www.icbeltramirozzano.edu.it,si,https://www.icbeltramirozzano.edu.it,Spaggiari,si
+MIIC8GG00C,I.C. Monte Amiata,https://www.icsmonteamiata.edu.it,si,https://www.icsmonteamiata.edu.it,Spaggiari; Axios; WordPress (tema scuole),no
+MIIC8FM00A,I.C. Viale Liguria,https://www.icsliguriarozzano.edu.it,si,https://icsliguriarozzano.edu.it/,Axios; WordPress (tema scuole),si
+MIIC880008,Ic Orchidee,https://www.icorchidee.edu.it,si,https://www.icorchidee.edu.it,Axios; WordPress (tema scuole),si
+MIIS01900L,Italo Calvino,https://www.istitutocalvino.edu.it,si,https://www.istitutocalvino.edu.it,Axios; WordPress (tema scuole),si
+MIIC81300D,Ic Don Carlo Gnocchi,https://www.icsancolombano.edu.it,si,https://www.icsancolombano.edu.it,Spaggiari,si
+MIIC8FB00P,I.C. Margherita Hack,https://www.icsmargheritahacksandonatomi.edu.it,si,https://www.icsmargheritahacksandonatomi.edu.it,Porte Aperte sul Web; Axios; WordPress (tema scuole),no
+MIIC8FA00V,Ic Via Liberta',https://www.icvialiberta.edu.it,si,https://icvialiberta.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIS037006,Is Piero Della Francesca,https://www.iisdellafra.edu.it,si,https://www.iisdellafra.edu.it,Spaggiari,si
+MITF390005,Istituto Tecnico E Liceo - E. Mattei,https://www.itismattei.edu.it,si,https://www.itismattei.edu.it,Argo; WordPress (tema scuole),si
+MIPS11000C,Liceo - P. Levi,https://www.levi.edu.it,si,https://www.levi.edu.it,Axios; WordPress (tema scuole),si
+MIIC89300A,Ic Enrico Fermi,https://www.icsfermi.edu.it,si,https://www.icsfermi.edu.it,Spaggiari; WordPress (tema scuole),si
+MIIC8EM00Q,Ic G. Cavalcanti,https://www.icscavalcanti.edu.it,si,https://www.icscavalcanti.edu.it,Argo; WordPress (tema scuole),si
+MIIC895002,Ic Montessori,https://www.montessorionline.edu.it,si,https://www.montessorionline.edu.it,Spaggiari,si
+MIIC845001,Ic Carducci,https://www.icscarducci.edu.it,si,https://www.icscarducci.edu.it,Axios,no
+MIIC865006,Ic Sedriano,https://www.icsedriano.edu.it,si,https://icsedriano.edu.it/,Axios,no
+MIIC8BK00L,Ic A.B. Sabin,https://www.icsabin.edu.it,si,https://www.icsabin.edu.it,Spaggiari; WordPress (tema scuole),si
+MIIC8BX008,Ic Albert Schweitzer,https://www.icschweitzer.it,no,,,no
+MIIC8BW00C,Ic Rosanna Galbusera,https://www.icgalbusera.edu.it,si,https://www.icgalbusera.edu.it,Spaggiari,no
+MIIC8EP007,I.C. Leonardo Da Vinci,https://icleonardodavincisenago.edu.it,si,https://icleonardodavincisenago.edu.it,Axios,si
+MIIC8ER00V,Ic Marco Polo,https://www.marcopolosenago.edu.it,si,https://marcopolosenago.edu.it/,Axios; Nuvola / Madisoft; WordPress (tema scuole),si
+MIIS008006,A. Spinelli C. Molaschi,https://www.iisaltierospinelli.it,si,https://iisaltierospinelli.it/,Axios,no
+MIIS04700R,E. De Nicola,https://www.iisdenicola.edu.it,si,https://www.iisdenicola.edu.it,Axios; WordPress (tema scuole),no
+MIIC8EU00Q,I.C.Breda,https://www.icbredasesto.gov.it,no,,,no
+MIRC12000G,I.P. - E. Falck,https://www.ipfalck.it,si,https://www.ipfalck.edu.it/,Argo; WordPress (tema scuole),si
+MIIC8A100T,Ic Anna Frank,https://www.icsfrank-sestosg.edu.it,si,https://www.icsfrank-sestosg.edu.it,Axios; WordPress (tema scuole),si
+MIIC8C800T,Ic Dante Alighieri,https://www.comprensivodante.edu.it,no,,,no
+MIIC8A0002,Ic G.Pascoli,https://www.icsestopascoli.gov.it,no,,,no
+MIIC8A5005,Ic Martiri Della Liberta,https://www.ic-martiridellaliberta.edu.it,si,https://www.ic-martiridellaliberta.edu.it,Axios; WordPress (tema scuole),si
+MIIC8AZ009,Ic R0Vani,https://www.rovani.edu.it,si,https://www.rovani.edu.it,Nuvola / Madisoft; WordPress (tema scuole),si
+MIPM070008,Liceo - Erasmo Da Rotterdam,https://www.erasmosesto.edu.it,si,https://www.erasmosesto.edu.it,Spaggiari,si
+MIIC8BN004,Ic Leonardo Da Vinci,https://www.icsettalarodano.edu.it,si,https://icsettalarodano.edu.it/,Axios,si
+MIIC83200V,I.C. Settimo Milanese,https://www.icsettimomilanese.edu.it,si,https://www.icsettimomilanese.edu.it,Axios; WordPress (tema scuole),si
+MIIC83300P,Ic Regina Elena,https://www.icsolaro.edu.it,si,https://icsolaro.edu.it/,Axios; WordPress (tema scuole),si
+MIIC8CJ00N,Ic M. Gandhi,https://www.icsgandhi.edu.it,si,https://www.icsgandhi.edu.it,Axios; WordPress (tema scuole),si
+MIIC8EQ003,Ic Gobetti,https://www.icsgobetti.edu.it,si,https://www.icsgobetti.edu.it,Axios; WordPress (tema scuole),si
+MIIC89000V,Ic R Franceschi,https://www.icfranceschi.gov.it,no,,,no
+MITD51000Q,I.T. Economico E Tecnologico- J. Nizzola,https://www.jacoponizzola.edu.it,no,,,no
+MIIC8B2008,Ic Ai Nostri Caduti,https://www.ictrezzo.edu.it,si,https://ictrezzo.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC836006,Ic Don Lorenzo Milani,https://www.comprensivoturbigo.edu.it,si,https://www.comprensivoturbigo.edu.it,Porte Aperte sul Web,si
+MIIC8B3004,Ic A. Diaz,https://www.icsdiazvaprio.edu.it,si,https://icsdiazvaprio.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC873005,Ic G. Rodari,https://ww.isco-rodari.edu.it,no,,,no
+MIIC8BP00X,"I.C. ""Carlo Levi""",https://www.icsvignate.edu.it,si,https://www.icsvignate.edu.it,Spaggiari,si
+MIIS08300X,G. Mendel,https://www.agrariomendel.edu.it,si,https://agrariomendel.edu.it/,Argo,no
+MIIC8DK00T,Ic Villa Cortese,https://www.icvillacortese.edu.it,si,https://icvillacortese.edu.it/,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no
+MIIC8B000L,I. C. Claudio Abbado,https://icsclaudioabbado.edu.it,si,https://icsclaudioabbado.edu.it,Axios; WordPress (tema scuole),si
+MIIS09200P,E. Alessandrini,https://www.alessandrinimainardi.edu.it,si,https://alessandrinimainardi.edu.it/,Argo; WordPress (tema scuole),no
+MIIC86200P,Ic D.Alighieri Di Vittuone,https://www.icsvittuone.edu.it,si,https://icsvittuone.edu.it/,Axios; WordPress (tema scuole),si
+MIIC8A300D,Ic Della Margherita,https://icdellamargherita.edu.it,si,https://icdellamargherita.edu.it,Nuvola / Madisoft; WordPress (tema scuole); Joomla,no

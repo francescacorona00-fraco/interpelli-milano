@@ -1,0 +1,10 @@
+# Cose che restano solo sul Mac e non vanno su GitHub
+.venv/
+__pycache__/
+.DS_Store
+# File grande (12 MB) che si riscarica quando serve con 1_elenco_scuole.py
+dati/scuole_statali_italia.csv
+# Si ricreano a ogni giro
+bacheca.html
+dati/ultimo_giro.txt
+_sito/

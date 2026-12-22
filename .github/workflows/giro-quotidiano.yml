@@ -1,0 +1,63 @@
+# Il giro automatico: ogni mattina GitHub accende un computer, lancia il segugio,
+# rifà la bacheca, salva i dati nel repository e mette online la bacheca.
+name: Giro quotidiano
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # ogni giorno alle 5:00 UTC = 6:00 in Italia (7:00 d'estate)
+  workflow_dispatch:       # bottone "Run workflow" per lanciarlo a mano
+
+permissions:
+  contents: write   # per salvare i dati nuovi
+  pages: write      # per mettere online la bacheca
+  id-token: write
+
+concurrency:
+  group: giro
+  cancel-in-progress: false
+
+jobs:
+  giro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblica.outputs.page_url }}
+    steps:
+      - name: Prendo i file del progetto
+        uses: actions/checkout@v4
+
+      - name: Preparo Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installo pypdf (per leggere i PDF)
+        run: pip install -r requirements.txt
+
+      - name: Il segugio cerca gli interpelli
+        run: python scripts/3_segugio.py
+
+      - name: Creo la bacheca
+        run: python scripts/4_bacheca.py
+
+      - name: Salvo i dati nel repository
+        run: |
+          git config user.name "Giro automatico"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/interpelli.json dati/nuovi_per_te.json
+          git diff --cached --quiet || git commit -m "Giro del $(date +%d/%m/%Y)"
+          git push
+
+      - name: Preparo la pagina
+        run: |
+          mkdir -p _sito
+          cp bacheca.html _sito/index.html
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _sito
+      - name: Metto online la bacheca
+        id: pubblica
+        uses: actions/deploy-pages@v4

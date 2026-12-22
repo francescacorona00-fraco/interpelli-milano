@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interpelli Milano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --carta:light-dark(#fbfaf6,#14161f);
+  --riga:light-dark(#e9e6dc,#232636);
+  --ink:light-dark(#17181c,#eef0f6);
+  --tenue:light-dark(#5d5f68,#a2a6b8);
+  --blu:light-dark(#1f3fbf,#1b2a6e);
+  --blu-ink:#ffffff;
+  --blu-tenue:light-dark(#c9d3ff,#aab7f0);
+  --rosso:light-dark(#d62f2f,#ff6b5e);
+  --verde:light-dark(#1d7a46,#4fd18b);
+  --ambra:light-dark(#b25d00,#ffb547);
+  --chip:light-dark(#ffffff,#1c1f2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--carta);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;
+  background-image:linear-gradient(var(--riga) 1px,transparent 1px),linear-gradient(90deg,var(--riga) 1px,transparent 1px);
+  background-size:24px 24px}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1040px;margin:0 auto}
+h1,h2,.num{font-family:"Schibsted Grotesk",Inter,sans-serif}
+
+/* testata blu, come la copertina di un quaderno */
+header{background:var(--blu);color:var(--blu-ink);padding-block:clamp(28px,5vw,56px) 0}
+header .top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+header .marchio{font-weight:700;font-family:"Schibsted Grotesk",sans-serif;font-size:18px}
+header .agg{color:var(--blu-tenue);font-size:14px}
+header h1{font-size:clamp(34px,6vw,56px);line-height:1.02;margin:28px 0 8px;font-weight:800;max-width:16ch}
+header p.sotto{color:var(--blu-tenue);margin:0 0 28px;max-width:60ch}
+.classi{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:28px}
+.classi button{all:unset;cursor:pointer;border:1.5px solid rgb(255 255 255/.45);border-radius:10px;
+  padding:8px 12px;min-height:44px;display:flex;flex-direction:column;justify-content:center;color:#fff}
+.classi button b{font-family:"Schibsted Grotesk",sans-serif;font-size:17px;line-height:1.1}
+.classi button span{font-size:12.5px;color:var(--blu-tenue);line-height:1.2}
+.classi button[aria-pressed=true]{background:#fff;color:var(--blu);border-color:#fff}
+.classi button[aria-pressed=true] span{color:var(--blu)}
+.classi button:focus-visible,.barra button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--rosso);outline-offset:2px}
+
+/* barra dei filtri */
+.barra{position:sticky;top:0;z-index:3;background:var(--carta);border-bottom:1px solid var(--riga);padding-block:12px}
+.barra .in{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.gruppo{display:flex;border:1.5px solid var(--ink);border-radius:10px;overflow:hidden}
+.gruppo button{all:unset;cursor:pointer;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:14.5px;font-weight:500}
+.gruppo button+button{border-left:1.5px solid var(--ink)}
+.gruppo button[aria-pressed=true]{background:var(--ink);color:var(--carta)}
+#cerca{flex:1 1 220px;font:inherit;font-size:16px;padding:9px 12px;border:1.5px solid var(--ink);border-radius:10px;background:var(--chip);color:var(--ink)}
+
+/* elenco: una riga del registro per avviso */
+main{padding-block:24px 64px}
+.conta{color:var(--tenue);font-size:14px;margin:0 0 12px}
+.avviso{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:16px;align-items:center;
+  background:var(--chip);border:1.5px solid var(--riga);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.avviso.passato{opacity:.55}
+.data{text-align:center;border-radius:10px;padding:8px 4px;background:var(--carta);border:1.5px solid var(--riga)}
+.data .num{display:block;font-size:30px;font-weight:800;line-height:1}
+.data .mese{display:block;font-size:13px;text-transform:lowercase;color:var(--tenue)}
+.data .cosa{display:block;font-size:11.5px;color:var(--tenue);margin-top:2px}
+.data.urgente{border-color:var(--rosso);color:var(--rosso)}
+.data.urgente .mese,.data.urgente .cosa{color:var(--rosso)}
+.scuola{font-weight:600;font-size:16.5px;line-height:1.3}
+.scuola small{font-weight:400;color:var(--tenue);font-size:14.5px}
+.tit{color:var(--tenue);font-size:14.5px;margin-top:2px;overflow-wrap:anywhere}
+.etichette{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;font-weight:600;border-radius:6px;padding:1px 8px;border:1.5px solid currentColor}
+.tag.classe{background:var(--blu);border-color:var(--blu);color:#fff}
+.tag.aperto{color:var(--verde)}.tag.scade{color:var(--rosso)}.tag.boh{color:var(--ambra)}.tag.scaduto{color:var(--tenue)}
+.apri{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--carta);
+  text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
+.vuoto{border:1.5px dashed var(--tenue);border-radius:14px;padding:32px 20px;text-align:center;background:var(--chip)}
+.vuoto h2{margin:0 0 6px;font-size:22px}
+.vuoto p{margin:0 0 16px;color:var(--tenue)}
+.vuoto button{all:unset;cursor:pointer;background:var(--blu);color:#fff;border-radius:10px;padding:0 16px;min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+footer{color:var(--tenue);font-size:13.5px;padding-bottom:40px}
+@media(max-width:640px){
+  .avviso{grid-template-columns:72px minmax(0,1fr)}
+  .avviso .azione{grid-column:1/-1}
+  .apri{width:100%;justify-content:center}
+  .data .num{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <div class="top"><span class="marchio">Interpelli Milano</span><span class="agg" id="agg"></span></div>
+    <h1 id="titolo">Interpelli per te</h1>
+    <p class="sotto" id="sotto"></p>
+    <div class="classi" id="classi" role="group" aria-label="Le tue classi di concorso"></div>
+  </div>
+</header>
+
+<div class="barra band">
+  <div class="in">
+    <div class="gruppo" role="group" aria-label="Quali avvisi">
+      <button id="f-mie" data-g="mie" data-v="si" aria-pressed="true">Le mie classi</button>
+      <button id="f-tutti" data-g="mie" data-v="no" aria-pressed="false">Tutti</button>
+    </div>
+    <div class="gruppo" role="group" aria-label="Stato">
+      <button id="f-aperti" data-g="stato" data-v="aperti" aria-pressed="true">Aperti</button>
+      <button id="f-scaduti" data-g="stato" data-v="tutti" aria-pressed="false">Anche scaduti</button>
+    </div>
+    <div class="gruppo" role="group" aria-label="Zona">
+      <button id="f-prov" data-g="zona" data-v="tutte" aria-pressed="true">Provincia</button>
+      <button id="f-mi" data-g="zona" data-v="milano" aria-pressed="false">Milano città</button>
+    </div>
+    <input type="search" id="cerca" placeholder="Cerca scuola o comune…" aria-label="Cerca scuola o comune">
+  </div>
+</div>
+
+<main class="band">
+  <div class="in">
+    <p class="conta" id="conta"></p>
+    <div id="lista"></div>
+  </div>
+</main>
+
+<footer class="band"><div class="in" id="piede">Le date sono lette in automatico dagli avvisi: prima di candidarti controlla sempre l'avviso originale.</div></footer>
+
+<script>
+{
+const DATI = /*DATI*/null;
+const lista = document.getElementById("lista");
+
+if (!DATI) {
+  document.getElementById("sotto").textContent = "Questa è solo la base della bacheca, senza dati.";
+  lista.innerHTML = `<div class="vuoto"><h2>Apri bacheca.html</h2><p>La bacheca vera è il file bacheca.html nella cartella del progetto: la crea lo script 4_bacheca.py.</p></div>`;
+} else {
+const CLASSI = [
+  ["A-01", "Disegno e storia dell'arte"],
+  ["A-60", "Tecnologia, medie"],
+  ["A-37", "Costruzioni e grafica"],
+  ["A-08", "Geometria, arredo, scenotecnica"],
+  ["A-02", "Metalli e oreficeria"],
+  ["A-16", "Disegno odontotecnico"],
+];
+const MESI = ["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
+const f = { mie: "si", stato: "aperti", zona: "tutte", classi: new Set(), testo: "" };
+
+const giorno = iso => new Date(iso + "T00:00:00");
+const oggi = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
+const tra = iso => Math.round((giorno(iso) - oggi) / 864e5);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bella = iso => { const [a,m,g] = iso.split("-"); return `${+g} ${MESI[m-1]} ${a}`; };
+
+// una "scadenza" più di 45 giorni dopo la pubblicazione è quasi sempre la fine del contratto
+// (se non sappiamo quando è stato pubblicato: buona se è già passata o entro 45 giorni da oggi)
+function scadenza(i) {
+  if (!i.scadenza) return "";
+  if (!i.pubblicato) return tra(i.scadenza) <= 45 ? i.scadenza : "";
+  const d = (giorno(i.scadenza) - giorno(i.pubblicato)) / 864e5;
+  return d >= -1 && d <= 45 ? i.scadenza : "";
+}
+function stato(i) {
+  const s = scadenza(i);
+  if (s) {
+    const g = tra(s);
+    if (g < 0) return ["scaduto", "Scaduto"];
+    if (g <= 3) return ["scade", g === 0 ? "Scade oggi" : g === 1 ? "Scade domani" : `Scade tra ${g} giorni`];
+    return ["aperto", "Aperto"];
+  }
+  if (i.pubblicato && tra(i.pubblicato) < -20) return ["scaduto", "Probabilmente scaduto"];
+  return ["boh", i.pubblicato ? "Scadenza da verificare" : "Date da verificare"];
+}
+const tutti = DATI.interpelli.map(i => ({ ...i, st: stato(i), sc: scadenza(i) }));
+const mie = tutti.filter(i => i.classi_per_te.length);
+const apertiMie = mie.filter(i => i.st[0] === "aperto" || i.st[0] === "scade");
+const daVerificare = mie.filter(i => i.st[0] === "boh");
+
+// testata
+document.getElementById("agg").textContent = `Aggiornata il ${bella(DATI.aggiornato)} · ${DATI.scuole_controllate} scuole controllate`;
+document.getElementById("titolo").textContent =
+  apertiMie.length === 0 ? "Nessun interpello aperto per te, per ora"
+  : apertiMie.length === 1 ? "1 interpello aperto per te"
+  : `${apertiMie.length} interpelli aperti per te`;
+document.getElementById("sotto").textContent =
+  `Su ${tutti.length} avvisi trovati nelle scuole medie e superiori della provincia, ${mie.length === 1 ? "1 riguarda" : mie.length + " riguardano"} le tue classi` +
+  (daVerificare.length ? `: di ${daVerificare.length === 1 ? "1 non siamo riusciti" : daVerificare.length + " non siamo riusciti"} a leggere le date, controllalo tu.` : ".") +
+  ` Tocca una classe per vedere solo quella.`;
+const conta = c => mie.filter(i => i.classi_per_te.includes(c) && i.st[0] !== "scaduto").length;
+document.getElementById("classi").innerHTML = CLASSI.map(([c, n]) =>
+  `<button id="c-${c}" data-c="${c}" aria-pressed="false"><b>${c} · ${conta(c)}</b><span>${esc(n)}</span></button>`).join("");
+
+document.querySelectorAll(".classi button").forEach(b => b.addEventListener("click", () => {
+  const c = b.dataset.c;
+  f.classi.has(c) ? f.classi.delete(c) : f.classi.add(c);
+  b.setAttribute("aria-pressed", f.classi.has(c));
+  disegna();
+}));
+document.querySelectorAll(".gruppo button").forEach(b => b.addEventListener("click", () => {
+  f[b.dataset.g] = b.dataset.v;
+  document.querySelectorAll(`.gruppo button[data-g="${b.dataset.g}"]`).forEach(x => x.setAttribute("aria-pressed", x === b));
+  disegna();
+}));
+document.getElementById("cerca").addEventListener("input", e => { f.testo = e.target.value.trim().toLowerCase(); disegna(); });
+
+function scegli(g, v) { document.querySelector(`.gruppo button[data-g="${g}"][data-v="${v}"]`).click(); }
+
+function riquadroData(i) {
+  const iso = i.sc || i.pubblicato;
+  if (!iso) return `<div class="data"><span class="num">?</span><span class="cosa">data non letta</span></div>`;
+  const [a, m, g] = iso.split("-");
+  const urgente = i.st[0] === "scade";
+  return `<div class="data ${urgente ? "urgente" : ""}"><span class="num">${+g}</span><span class="mese">${MESI[m-1]} ${a.slice(2)}</span><span class="cosa">${i.sc ? "scadenza" : "pubblicato"}</span></div>`;
+}
+
+function disegna() {
+  const el = tutti.filter(i =>
+    (f.mie === "no" || i.classi_per_te.length) &&
+    (!f.classi.size || i.classi_per_te.some(c => f.classi.has(c))) &&
+    (f.stato === "tutti" || i.st[0] !== "scaduto") &&
+    (f.zona === "tutte" || i.comune === "Milano") &&
+    (!f.testo || `${i.scuola} ${i.comune} ${i.titolo}`.toLowerCase().includes(f.testo)));
+  const peso = { scade: 0, aperto: 1, boh: 2, scaduto: 3 };
+  el.sort((a, b) => peso[a.st[0]] - peso[b.st[0]]
+    || (a.st[0] === "scaduto" ? 0 : (a.sc || "9").localeCompare(b.sc || "9"))
+    || (b.sc || b.pubblicato || "").localeCompare(a.sc || a.pubblicato || ""));
+
+  document.getElementById("conta").textContent = el.length === 1 ? "1 avviso" : `${el.length} avvisi`;
+  if (!el.length) {
+    const soloAperti = f.stato === "aperti";
+    lista.innerHTML = `<div class="vuoto"><h2>Niente qui, per ora</h2>
+      <p>${soloAperti ? "Non ci sono avvisi aperti con questi filtri. Il segugio controlla di nuovo le scuole a ogni giro." : "Nessun avviso con questi filtri."}</p>
+      ${soloAperti ? `<button id="vedi-scaduti">Mostra anche gli scaduti</button>` : ""}</div>`;
+    document.getElementById("vedi-scaduti")?.addEventListener("click", () => scegli("stato", "tutti"));
+    return;
+  }
+  lista.innerHTML = el.map(i => `
+    <article class="avviso ${i.st[0] === "scaduto" ? "passato" : ""}">
+      ${riquadroData(i)}
+      <div>
+        <div class="scuola">${esc(i.scuola)} <small>· ${esc(i.comune)}</small></div>
+        <div class="tit">${esc(i.titolo)}</div>
+        <div class="etichette">
+          ${i.classi_per_te.map(c => `<span class="tag classe">${c}</span>`).join("")}
+          <span class="tag ${i.st[0]}">${i.st[1]}</span>
+        </div>
+      </div>
+      <div class="azione"><a class="apri" href="${esc(i.url)}" target="_blank" rel="noopener">Apri l'avviso</a></div>
+    </article>`).join("");
+}
+
+if (DATI.scuole_bloccate) document.getElementById("piede").textContent +=
+  ` ${DATI.scuole_bloccate === 1 ? "1 scuola usa" : DATI.scuole_bloccate + " scuole usano"} un portale che non si lascia leggere dai programmi: lì guardiamo solo il sito della scuola.`;
+disegna();
+}
+}
+</script>
+</body>
+</html>
