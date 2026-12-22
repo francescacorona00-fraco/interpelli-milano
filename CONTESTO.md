@@ -60,7 +60,7 @@ Negli avvisi i codici si scrivono in vari modi: A-60, A060, A60, AM01 (medie), A
 - Fase 3 (bacheca): `bacheca.html`, si apre con doppio clic. Prima grafica
   bocciata da Francesca ("non mi piace e non funziona": nel pannello aveva visto
   lo stampo vuoto). Rifatta: testata blu "quaderno", sfondo a quadretti, una riga
-  per avviso con il riquadro data, filtri a bottoni. In attesa del suo parere
+  per avviso con il riquadro data, filtri a bottoni. Approvata il 22/12/2026
 - Bacheca: una "scadenza" più di 45 giorni dopo la pubblicazione è ignorata
   (di solito è la fine del contratto); senza date → "Date da verificare"
 
@@ -72,8 +72,11 @@ Negli avvisi i codici si scrivono in vari modi: A-60, A060, A60, AM01 (medie), A
 - 376 avvisi su 868 senza data di pubblicazione letta
 - Lo stesso interpello a volte compare 2 volte (pagina + PDF allegato)
 - La pagina interpelli dell'Ufficio Scolastico di Milano non è ancora collegata
-- Fase 4: mettere online la bacheca e far girare il segugio ogni mattina (GitHub)
-- Notifiche (Telegram o email) quando esce un interpello per le sue classi
+- Notifiche (Telegram) quando esce un interpello per le sue classi: il segugio
+  scrive già `dati/nuovi_per_te.json`; serve che Francesca crei un bot Telegram
+  e metta la chiave nei "Secrets" del repository (mai nei file!)
+- Il giro su GitHub parte da computer negli USA: alcuni siti di scuole potrebbero
+  rispondere diversamente che dal Mac
 
 ## File
 - `CONTESTO.md` – questo file
@@ -88,8 +91,22 @@ Negli avvisi i codici si scrivono in vari modi: A-60, A060, A60, AM01 (medie), A
 - `scripts/4_bacheca.py` – crea la bacheca dai dati del segugio
 - `scripts/bacheca_modello.html` – lo "stampo" della bacheca (grafica e filtri)
 - `bacheca.html` – LA BACHECA da aprire (doppio clic)
-- `dati/ultimo_giro.txt` – resoconto dell'ultimo giro del segugio
+- `dati/ultimo_giro.txt` – resoconto dell'ultimo giro del segugio (solo sul Mac)
+- `dati/nuovi_per_te.json` – gli avvisi nuovi per le sue classi dell'ultimo giro
+- `.github/workflows/giro-quotidiano.yml` – il giro automatico di ogni mattina
+- `.gitignore` – cosa NON va su GitHub (.venv, file grande del Ministero, bacheca.html)
+- `README.md` – presentazione del progetto su GitHub
 
-## Come si aggiorna (dal Terminale, nella cartella del progetto)
+## Online (Fase 4, dal 22/12/2026)
+- Bacheca: https://francescacorona00-fraco.github.io/interpelli-milano/
+- Repository (pubblica): https://github.com/francescacorona00-fraco/interpelli-milano
+  sull'account personale `francescacorona00-fraco` (non nell'organizzazione del portfolio)
+- Ogni mattina alle 6:00 (7:00 d'estate) GitHub Actions lancia il segugio, rifà la
+  bacheca, salva `dati/interpelli.json` nel repository (commit "Giro del …") e
+  pubblica la bacheca con GitHub Pages
+- Per lanciarlo a mano: pagina Actions del repository → "Giro quotidiano" → "Run workflow"
+- Prima di cambiare i file sul Mac fare `git pull` (il giro automatico aggiunge commit)
+
+## Come si aggiorna a mano sul Mac (dal Terminale, nella cartella del progetto)
 1. `.venv/bin/python scripts/3_segugio.py` (circa 15 minuti)
 2. `python3 scripts/4_bacheca.py`
