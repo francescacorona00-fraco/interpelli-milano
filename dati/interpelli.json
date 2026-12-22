@@ -10461,7 +10461,7 @@
   "MIIS059003": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIS03900T": {
@@ -10483,7 +10483,7 @@
   "MIIS101008": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIVE01000P": {
@@ -10497,7 +10497,7 @@
   "MIIS07200D": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIS023008": {
@@ -10547,7 +10547,7 @@
   "MIIC8DD005": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8FU00A": {
@@ -10585,7 +10585,7 @@
   "MIIC8FW002": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8DW00R": {
@@ -10642,13 +10642,13 @@
   "MIIC80900T": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8BB008": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8B600G": {
@@ -10662,7 +10662,7 @@
   "MIIC8DG00L": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8C1003": {
@@ -10696,13 +10696,13 @@
   "MIIC814009": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8CH00T": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8CS002": {
@@ -10741,7 +10741,7 @@
   "MIIC81900C": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8D000T": {
@@ -10753,7 +10753,7 @@
   "MIIC8CB00V": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8C400E": {
@@ -10776,7 +10776,7 @@
   "MIIC8AN00D": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.mtcalcutta.eu'. (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.mtcalcutta.eu'. (_ssl.c:1011)>"
    ]
   },
   "MIIC8BD00X": {
@@ -10859,7 +10859,7 @@
   "MIIC8DF00R": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC81700R": {
@@ -11096,7 +11096,7 @@
   "MIPS070007": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
    ]
   },
   "MIIS09300E": {
@@ -11106,7 +11106,7 @@
   "MIIS05700B": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.istitutomoreschi.edu.it'. (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.istitutomoreschi.edu.it'. (_ssl.c:1011)>"
    ]
   },
   "MIIS081008": {
@@ -11118,7 +11118,7 @@
   "MIIS058007": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIS02200C": {
@@ -11180,7 +11180,7 @@
   "MIIC8EC00X": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icaresegelsi.edu.it'. (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icaresegelsi.edu.it'. (_ssl.c:1011)>"
    ]
   },
   "MIIC8EB004": {
@@ -11198,7 +11198,7 @@
   "MIIC860003": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC886007": {
@@ -11243,13 +11243,13 @@
   "MIIC8A800L": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8ED00Q": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MITD330007": {
@@ -11267,7 +11267,7 @@
   "MIIC8GE00R": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8GF00L": {
@@ -11330,7 +11330,7 @@
   "MIIC837002": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8E500G": {
@@ -11375,7 +11375,7 @@
   "MIIC8BA00C": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.scuolacesate.edu.it'. (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.scuolacesate.edu.it'. (_ssl.c:1011)>"
    ]
   },
   "MIIS02800B": {
@@ -11399,13 +11399,13 @@
   "MIIC8AQ005": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8AR001": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8AP009": {
@@ -11454,7 +11454,7 @@
   "MIIC85600B": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8AW00T": {
@@ -11467,7 +11467,7 @@
   "MIIC8EN00G": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8FL00E": {
@@ -11494,7 +11494,7 @@
   "MIIC88800V": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC88900P": {
@@ -11507,7 +11507,7 @@
   "MIIC887003": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIPS26000A": {
@@ -11517,7 +11517,7 @@
   "MIIC83800T": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8AY00D": {
@@ -11565,13 +11565,13 @@
   "MIIS10300X": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8E600B": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8BF00G": {
@@ -11583,7 +11583,7 @@
   "MITF21000B": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.marconigorgonzola.edu.it'. (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.marconigorgonzola.edu.it'. (_ssl.c:1011)>"
    ]
   },
   "MIIS016005": {
@@ -11604,7 +11604,7 @@
   "MIIC88200X": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.iclacchiarella.edu.it'. (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.iclacchiarella.edu.it'. (_ssl.c:1011)>"
    ]
   },
   "MIIC8BE00Q": {
@@ -11695,7 +11695,7 @@
   "MIPC140005": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC84200D": {
@@ -11733,7 +11733,7 @@
   "MIIC89700N": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icfrisimelegnano.edu.it'. (_ssl.c:1129)>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icfrisimelegnano.edu.it'. (_ssl.c:1011)>"
    ]
   },
   "MIIS02100L": {
@@ -11757,7 +11757,7 @@
   "MIIC8BM008": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIPS210009": {
@@ -11769,13 +11769,13 @@
   "MIIC872009": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC85300X": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8DB00D": {
@@ -11904,7 +11904,7 @@
   "MIIC8FD00A": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIS029007": {
@@ -11957,13 +11957,13 @@
   "MIIS08900V": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8FN006": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8GD001": {
@@ -12117,7 +12117,7 @@
   "MIIC8BX008": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8BW00C": {
@@ -12152,7 +12152,7 @@
   "MIIC8EU00Q": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIRC12000G": {
@@ -12180,7 +12180,7 @@
   "MIIC8A0002": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8A5005": {
@@ -12235,7 +12235,7 @@
   "MIIC89000V": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MITD51000Q": {
@@ -12261,7 +12261,7 @@
   "MIIC873005": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "home non raggiungibile: <urlopen error [Errno -2] Name or service not known>"
    ]
   },
   "MIIC8BP00X": {
