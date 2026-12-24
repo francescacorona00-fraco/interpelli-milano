@@ -10527,6 +10527,54 @@
    "pubblicato": "",
    "letto": true,
    "trovato_il": "2026-12-23"
+  },
+  {
+   "codice_scuola": "MIIC8FY00N",
+   "scuola": "I.C . \"Nazario Sauro\"",
+   "comune": "Milano",
+   "titolo": "FIRMATO_2026_12_22_III_Interpello_supplenze_a.s._2026-27",
+   "url": "https://icnazariosauro.edu.it/wp-content/uploads/2024/08/FIRMATO_2026_12_22_III_Interpello_supplenze_a.s._2026-27.pdf",
+   "classi_per_te": [],
+   "scadenza": "2027-01-03",
+   "pubblicato": "2024-08-01",
+   "letto": true,
+   "trovato_il": "2026-12-24"
+  },
+  {
+   "codice_scuola": "MIIC8EG007",
+   "scuola": "Ic Rita Levi Montalcini",
+   "comune": "Buccinasco",
+   "titolo": "1895 | 23/12/2026 11:33 N.Prot.: 0008423 | 2026/2027 | 1 | DOCENTE | N.2 Posti Sostegno Scuola Primaria fino al 30/06/2027 | 23/12/2026 00:00 29/12/2026 12:00",
+   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw43ihKIXw5QBwqAJVQ%3d%3d",
+   "classi_per_te": [],
+   "scadenza": "",
+   "pubblicato": "",
+   "letto": true,
+   "trovato_il": "2026-12-24"
+  },
+  {
+   "codice_scuola": "MIIC8EG007",
+   "scuola": "Ic Rita Levi Montalcini",
+   "comune": "Buccinasco",
+   "titolo": "PDF",
+   "url": "https://www.icrlmontalcini.edu.it/wp-content/uploads/2026/12/Interpello-2-Posti-sostegno-Primaria-30_06_2027.pdf",
+   "classi_per_te": [],
+   "scadenza": "2026-12-29",
+   "pubblicato": "2026-12-01",
+   "letto": true,
+   "trovato_il": "2026-12-24"
+  },
+  {
+   "codice_scuola": "MIIC86200P",
+   "scuola": "Ic D.Alighieri Di Vittuone",
+   "comune": "Vittuone",
+   "titolo": "3864 | 23/12/2026 09:47 | 2026/2027 | 1 | DOCENTE | Interpello per la classe di concorso ADAA, n. 12,5 ore, dal 07-01-2027 al 30-06-2027 | 23/12/2026 10:00 28/12/2026 10:00",
+   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5YBwqAJWg%3d%3d",
+   "classi_per_te": [],
+   "scadenza": "",
+   "pubblicato": "",
+   "letto": true,
+   "trovato_il": "2026-12-24"
   }
  ],
  "fonti": {
@@ -10595,10 +10643,10 @@
    "errori": []
   },
   "MIIC8FY00N": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://icnazariosauro.edu.it/servizio/interpelli-docente/"
+   ],
+   "errori": []
   },
   "MIIC8FV006": {
    "fonti": [],
@@ -10611,10 +10659,10 @@
    "errori": []
   },
   "MIIC8FP00T": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://icsolmi.edu.it/tipologia-articolo/interpelli/"
+   ],
+   "errori": []
   },
   "MIIC8DD005": {
    "fonti": [],
@@ -10760,10 +10808,10 @@
    "errori": []
   },
   "MIIC815005": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhPDlAHCoAlV"
+   ],
+   "errori": []
   },
   "MIIC814009": {
    "fonti": [],
@@ -10836,9 +10884,7 @@
   },
   "MIIC8DA00N": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "errori": []
   },
   "MIIC8B400X": {
    "fonti": [
@@ -10922,10 +10968,11 @@
    "errori": []
   },
   "MIIC8C500A": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://calasanzio.edu.it/interpelli-a-s-26-27/",
+    "https://calasanzio.edu.it/tipologia-articolo/interpelli/"
+   ],
+   "errori": []
   },
   "MIIC8DF00R": {
    "fonti": [],
@@ -10987,9 +11034,7 @@
   },
   "MIIC8DZ008": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "errori": []
   },
   "MIIS107007": {
    "fonti": [
@@ -11058,11 +11103,9 @@
    "errori": []
   },
   "MIPC05000V": {
-   "fonti": [
-    "https://web.spaggiari.eu/sdg/app/default/comunicati.php?sede_codice=MILG0002"
-   ],
+   "fonti": [],
    "errori": [
-    "portale che blocca i programmi: https://web.spaggiari.eu/sdg/app/default/comunicati.php?sede_codice=MILG0002"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'liceoberchet.edu.it'. (_ssl.c:1011)>"
    ]
   },
   "MIPC03000N": {
@@ -11599,10 +11642,10 @@
    "errori": []
   },
   "MIIC8AX00N": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://icfermicusano.edu.it/servizio/interpelli/"
+   ],
+   "errori": []
   },
   "MIIC874001": {
    "fonti": [],
@@ -11941,9 +11984,7 @@
   },
   "MIIC8BT007": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "errori": []
   },
   "MIIC8AB00N": {
    "fonti": [
@@ -12156,10 +12197,13 @@
    "errori": []
   },
   "MIIC89300A": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icsfermi.edu.it'. (_ssl.c:1011)>"
-   ]
+   "fonti": [
+    "https://www.icsfermi.edu.it/2026/09/18/interpello-per-la-scuola-primaria-2/",
+    "https://www.icsfermi.edu.it/2026/10/05/interpello-scuola-primaria-e-scuola-dellinfanzia/",
+    "https://www.icsfermi.edu.it/2026/10/12/interpello-per-la-ricerca-di-docenti-scuola-dellinfanzia/",
+    "https://www.icsfermi.edu.it/2026/11/04/interpello-scuola-primaria-2/"
+   ],
+   "errori": []
   },
   "MIIC8EM00Q": {
    "fonti": [
@@ -12356,7 +12400,7 @@
   "MIIC8B000L": {
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRvDmAHCoAlX",
-    "https://www.mim.gov.it/web/milano/-/aggiornamento-sezione-interpelli-ricerca-supplenti-110"
+    "https://www.mim.gov.it/web/milano/-/aggiornamento-sezione-interpelli-ricerca-supplenti-111"
    ],
    "errori": [
     "https://www.mim.gov.it/web/milano/comunicazioni?p_p_id=1_WAR_miurmulticategoriesnavigator100SNAPSHOT&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_r_p_categoryIds=9605354: HTTP Error 403: Forbidden",
@@ -12369,10 +12413,11 @@
    "errori": []
   },
   "MIIC86200P": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://icsvittuone.edu.it/servizio/interpello/",
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5YBwqAJWg%3d%3d"
+   ],
+   "errori": []
   },
   "MIIC8A300D": {
    "fonti": [],
