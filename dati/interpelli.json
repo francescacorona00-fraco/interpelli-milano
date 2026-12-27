@@ -10623,6 +10623,18 @@
    "pubblicato": "",
    "letto": true,
    "trovato_il": "2026-12-26"
+  },
+  {
+   "codice_scuola": "MIIC8EK004",
+   "scuola": "I.C. Karol Wojtyla",
+   "comune": "Garbagnate Milanese",
+   "titolo": "Pubblicazione graduatoria DEFINITIVA da interpello per Scuola Primaria e Infanzia",
+   "url": "https://www.icwojtylagarbagnate.edu.it/pubblicazione-graduatoria-definitiva-da-interpello-per-scuola-primaria-e-infanzia/",
+   "classi_per_te": [],
+   "scadenza": "",
+   "pubblicato": "",
+   "letto": true,
+   "trovato_il": "2026-12-27"
   }
  ],
  "fonti": {
@@ -10691,10 +10703,10 @@
    "errori": []
   },
   "MIIC8FY00N": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://icnazariosauro.edu.it/servizio/interpelli-docente/"
+   ],
+   "errori": []
   },
   "MIIC8FV006": {
    "fonti": [],
@@ -10707,10 +10719,10 @@
    "errori": []
   },
   "MIIC8FP00T": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://icsolmi.edu.it/tipologia-articolo/interpelli/"
+   ],
+   "errori": []
   },
   "MIIC8DD005": {
    "fonti": [],
@@ -10864,9 +10876,11 @@
    ]
   },
   "MIIC815005": {
-   "fonti": [],
+   "fonti": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhPDlAHCoAlV"
+   ],
    "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhPDlAHCoAlV: HTTP Error 503: Service Unavailable"
    ]
   },
   "MIIC814009": {
@@ -10942,9 +10956,7 @@
   },
   "MIIC8DA00N": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "errori": []
   },
   "MIIC8B400X": {
    "fonti": [
@@ -11032,10 +11044,11 @@
    ]
   },
   "MIIC8C500A": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://calasanzio.edu.it/interpelli-a-s-26-27/",
+    "https://calasanzio.edu.it/tipologia-articolo/interpelli/"
+   ],
+   "errori": []
   },
   "MIIC8DF00R": {
    "fonti": [],
@@ -11101,9 +11114,7 @@
   },
   "MIIC8DZ008": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "errori": []
   },
   "MIIS107007": {
    "fonti": [
@@ -11287,7 +11298,7 @@
   "MIPS070007": {
    "fonti": [],
    "errori": [
-    "home non raggiungibile: <urlopen error [Errno 101] Network is unreachable>"
+    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
    ]
   },
   "MIIS09300E": {
@@ -11737,10 +11748,10 @@
    "errori": []
   },
   "MIIC8AX00N": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://icfermicusano.edu.it/servizio/interpelli/"
+   ],
+   "errori": []
   },
   "MIIC874001": {
    "fonti": [],
@@ -12092,9 +12103,7 @@
   },
   "MIIC8BT007": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "errori": []
   },
   "MIIC8AB00N": {
    "fonti": [
@@ -12109,10 +12118,10 @@
    ]
   },
   "MIIC8A4009": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.icdanielamauro.edu.it'. (_ssl.c:1011)>"
-   ]
+   "fonti": [
+    "https://www.icdanielamauro.edu.it/servizi/personale-scolastico/interpelli"
+   ],
+   "errori": []
   },
   "MIIC8D5001": {
    "fonti": [
@@ -12493,10 +12502,10 @@
    "errori": []
   },
   "MIIC836006": {
-   "fonti": [],
-   "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
-   ]
+   "fonti": [
+    "https://www.comprensivoturbigo.edu.it/servizi/personale-scolastico/interpelli"
+   ],
+   "errori": []
   },
   "MIIC8B3004": {
    "fonti": [],
@@ -12539,9 +12548,12 @@
    "errori": []
   },
   "MIIC86200P": {
-   "fonti": [],
+   "fonti": [
+    "https://icsvittuone.edu.it/servizio/interpello/",
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5YBwqAJWg%3d%3d"
+   ],
    "errori": [
-    "home non raggiungibile: <urlopen error timed out>"
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5YBwqAJWg%3d%3d: HTTP Error 503: Service Unavailable"
    ]
   },
   "MIIC8A300D": {
