@@ -10744,9 +10744,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HigJkaw5YBwqAJVA%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HigJkaw5YBwqAJVA%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC823004": {
    "fonti": [],
@@ -10775,9 +10773,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFkxLDkgHCoAlX",
     "https://www.icdeandreismilano.edu.it/comunicazione-di-annullamento-di-interpello/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFkxLDkgHCoAlX: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8FS00P": {
    "fonti": [],
@@ -10861,9 +10857,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFuBLDmAHCoAla",
     "https://www.icbrunomunari.edu.it/?servizio=mad"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFuBLDmAHCoAla: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8CF006": {
    "fonti": [
@@ -10871,17 +10865,13 @@
     "https://www.icscantu.edu.it/interpelli/",
     "https://www.icscantu.edu.it/servizio/interpelli/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhfDkgHCoAlT: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC815005": {
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhPDlAHCoAlV"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhPDlAHCoAlV: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC814009": {
    "fonti": [],
@@ -10900,9 +10890,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4bFoRLDmAHCoAlR",
     "https://www.icsdonorione.edu.it/servizio/intepelli/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4bFoRLDmAHCoAlR: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8F100V": {
    "fonti": [
@@ -10963,9 +10951,7 @@
     "https://icgalvani.edu.it/servizio/interpello/",
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOuw4XFuBTDmAHCoAlT"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOuw4XFuBTDmAHCoAlT: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8AN00D": {
    "fonti": [],
@@ -11039,9 +11025,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4zFkxLDlgHCoAlW",
     "https://www.comprensivosantambrogio.edu.it/servizio/interpello/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4zFkxLDlgHCoAlW: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8C500A": {
    "fonti": [
@@ -11092,9 +11076,7 @@
     "https://www.consolemarcello.edu.it/interpello-per-supplenza-scuola-primaria/",
     "https://www.consolemarcello.edu.it/interpello-primaria-sostegno-adee/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4zihKIbw5YBwqAJUA%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8CG002": {
    "fonti": [],
@@ -11108,9 +11090,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFuBvDkgHCoAlT"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFuBvDkgHCoAlT: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8DZ008": {
    "fonti": [],
@@ -11154,7 +11134,9 @@
   },
   "MITN03000E": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 500: Internal Server Error"
+   ]
   },
   "MITF070009": {
    "fonti": [],
@@ -11209,9 +11191,7 @@
     "https://liceoeinsteinmilano.edu.it/novita/le-notizie/interpelli/",
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFuBTDkAHCoAlX"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFuBTDkAHCoAlX: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIPS08000T": {
    "fonti": [
@@ -11279,9 +11259,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4XCnRHDlAHCoAlQ"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4XCnRHDlAHCoAlQ: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MISL01000C": {
    "fonti": [],
@@ -11365,9 +11343,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCssOrw4bigLoVw5ABwqAJWw%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCssOrw4bigLoVw5ABwqAJWw%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIS003003": {
    "fonti": [],
@@ -11397,9 +11373,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4XigJkUw5cBwqAJWg%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4XigJkUw5cBwqAJWg%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC860003": {
    "fonti": [],
@@ -11437,16 +11411,14 @@
     "https://www.istitutocomprensivobinasco.edu.it/servizio/interpelli/"
    ],
    "errori": [
-    "http://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fihKIUw5IBwqAJVw%3d%3d: HTTP Error 503: Service Unavailable"
+    "http://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fihKIUw5IBwqAJVw%3d%3d: HTTP Error 522: <none>"
    ]
   },
   "MIIC8EE00G": {
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOpw4LFoRDDmAHCoAlR"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOpw4LFoRDDmAHCoAlR: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8A800L": {
    "fonti": [],
@@ -11483,9 +11455,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOtw4PCnRPDkAHCoAlU",
     "https://www.icb.edu.it/provvedimento-di-annullamento-in-autotutele-dellinterpello-per-la-ricerca-di-supplenti-prot-7115-del-22-9-2026/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOtw4PCnRPDkAHCoAlU: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8EF00B": {
    "fonti": [
@@ -11499,9 +11469,7 @@
     "https://www.icrlmontalcini.edu.it/interpelli-a-s-2024-25/",
     "https://www.icrlmontalcini.edu.it/interpelli-a-s-2026-27/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw43ihKIXw5QBwqAJVQ%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8BG00B": {
    "fonti": [],
@@ -11576,17 +11544,13 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HigJkaw5ABwqAJUA%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HigJkaw5ABwqAJUA%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8ET00X": {
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhbDlAHCoAlW"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4fFvhbDlAHCoAlW: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8BA00C": {
    "fonti": [],
@@ -11632,9 +11596,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRTDlAHCoAlT"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRTDlAHCoAlT: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MITF270003": {
    "fonti": [],
@@ -11650,7 +11612,9 @@
   },
   "MIIC8AU00C": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 502: Bad Gateway"
+   ]
   },
   "MIIC822008": {
    "fonti": [],
@@ -11667,9 +11631,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4fLnBDDkAHCoAlV"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4fLnBDDkAHCoAlV: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC85600B": {
    "fonti": [],
@@ -11704,9 +11666,7 @@
     "https://www.icsviadavinci.edu.it/interpello-primaria/",
     "https://www.icsviadavinci.edu.it/secondo-interpello-di-individuazione-personale-docente-a-tempo-determinato-scuola-secondaria-montessori-a-s-2026-2027/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDlQHCoAlU: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIS096002": {
    "fonti": [
@@ -11762,9 +11722,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOpw4LFoRHDlgHCoAlV",
     "https://www.russell-fontana.edu.it/servizio/interpello/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOpw4LFoRHDlgHCoAlV: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8EK004": {
    "fonti": [
@@ -11782,9 +11740,7 @@
     "https://www.icfutura.edu.it/servizio/interpello-scuola-primaria-posto-comune/",
     "https://www.icfutura.edu.it/servizio/interpello-supplenze-di-durata-e-orario-variabile-fino-a-10-giorni/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CtMOuw4XCnRbDkwHCoAlR: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8A6001": {
    "fonti": [],
@@ -11900,9 +11856,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOrw4figJwTw5EBwqAJUg%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOrw4figJwTw5EBwqAJUg%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8FQ00N": {
    "fonti": [
@@ -11971,9 +11925,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CtsOuw4XigJwVw5gBwqAJVQ%3d%3d",
     "https://www.istitutobenini.edu.it/servizio/interpello/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CtsOuw4XigJwVw5gBwqAJVQ%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8E300X": {
    "fonti": [
@@ -11996,9 +11948,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCs8Ouw4bigJwbw5ABwqAJWg%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCs8Ouw4bigJwbw5ABwqAJWg%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC872009": {
    "fonti": [],
@@ -12087,9 +12037,7 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCsMOrw4HCnRTDkAHCoAlX",
     "https://www.icsvialelegnano.edu.it/servizio/interpello/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCsMOrw4HCnRTDkAHCoAlX: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIPS290006": {
    "fonti": [],
@@ -12158,18 +12106,14 @@
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4fCnRbDkgHCoAlQ",
     "https://www.icpaoloneglia.edu.it/servizio/mad/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4fCnRbDkgHCoAlQ: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8B500Q": {
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCs8Ouw4HFkxXDkAHCoAlX",
     "https://www.pozzuoloscuole.edu.it/servizio/procedure-di-interpello/"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCs8Ouw4HFkxXDkAHCoAlX: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC810002": {
    "fonti": [
@@ -12239,9 +12183,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4fCnRLDlgHCoAlb"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4fCnRLDlgHCoAlb: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIPS120003": {
    "fonti": [
@@ -12255,9 +12197,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4XihKIbw5QBwqAJUA%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4XihKIbw5QBwqAJUA%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC87600L": {
    "fonti": [],
@@ -12283,9 +12223,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HFvhTDmAHCoAlQ"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HFvhTDmAHCoAlQ: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIS01900L": {
    "fonti": [
@@ -12424,9 +12362,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRvDlgHCoAlV"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRvDlgHCoAlV: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8A0002": {
    "fonti": [],
@@ -12475,9 +12411,7 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCs8Ouw4HFkxbDlwHCoAlS"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCs8Ouw4HFkxbDlwHCoAlS: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8EQ003": {
    "fonti": [
@@ -12537,7 +12471,6 @@
     "https://www.mim.gov.it/web/milano/-/aggiornamento-sezione-interpelli-ricerca-supplenti-111"
    ],
    "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRvDmAHCoAlX: HTTP Error 503: Service Unavailable",
     "https://www.mim.gov.it/web/milano/comunicazioni?p_p_id=1_WAR_miurmulticategoriesnavigator100SNAPSHOT&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_r_p_categoryIds=9605354: HTTP Error 403: Forbidden",
     "https://www.mim.gov.it/web/milano/comunicazioni?p_p_id=1_WAR_miurmulticategoriesnavigator100SNAPSHOT&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_r_p_categoryIds=9605355: HTTP Error 403: Forbidden",
     "https://www.mim.gov.it/web/milano/comunicazioni?p_p_id=1_WAR_miurmulticategoriesnavigator100SNAPSHOT&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_r_p_categoryIds=9102616: HTTP Error 403: Forbidden"
@@ -12552,9 +12485,7 @@
     "https://icsvittuone.edu.it/servizio/interpello/",
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5YBwqAJWg%3d%3d"
    ],
-   "errori": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOrw4TigJkbw5YBwqAJWg%3d%3d: HTTP Error 503: Service Unavailable"
-   ]
+   "errori": []
   },
   "MIIC8A300D": {
    "fonti": [],
