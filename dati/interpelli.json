@@ -10635,6 +10635,30 @@
    "pubblicato": "",
    "letto": true,
    "trovato_il": "2026-12-27"
+  },
+  {
+   "codice_scuola": "MIIC8D5001",
+   "scuola": "Ic Via Viquarterio",
+   "comune": "Pieve Emanuele",
+   "titolo": "timbro INTERPELLO 28 dicembre 2026 POSTO SOSTEGNO ...",
+   "url": "https://www.icviquarterio.edu.it/wp-content/uploads/2026/04/timbro_INTERPELLO-28-dicembre-2026-POSTO-SOSTEGNO-INFANZIA.pdf",
+   "classi_per_te": [],
+   "scadenza": "2026-12-28",
+   "pubblicato": "2026-04-01",
+   "letto": true,
+   "trovato_il": "2026-12-29"
+  },
+  {
+   "codice_scuola": "MIIC8B500Q",
+   "scuola": "Ic A.Manzoni",
+   "comune": "Pozzuolo Martesana",
+   "titolo": "3869 | 28/12/2026 10:13 N.Prot.: 0017884 | 2026/2027 | 1 | DOCENTE | Interpello n. 1 posto ADAA –Sostegno scuola INFANZIA dal 07/01/2027 al 30/06/2027 | 28/12/2026 10:15 29/12/2026 11:00",
+   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCs8Ouw4HFkxXDkAHCoAlX",
+   "classi_per_te": [],
+   "scadenza": "",
+   "pubblicato": "",
+   "letto": true,
+   "trovato_il": "2026-12-29"
   }
  ],
  "fonti": {
@@ -10646,7 +10670,9 @@
   },
   "MIIS03900T": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS00400V": {
    "fonti": [],
@@ -10910,7 +10936,9 @@
   },
   "MIIC8GH008": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC82400X": {
    "fonti": [
@@ -10980,7 +11008,9 @@
   },
   "MIIC8CD00E": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8CV007": {
    "fonti": [],
@@ -10996,7 +11026,9 @@
   },
   "MIIC8DS00D": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8CW003": {
    "fonti": [],
@@ -11134,9 +11166,7 @@
   },
   "MITN03000E": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: HTTP Error 500: Internal Server Error"
-   ]
+   "errori": []
   },
   "MITF070009": {
    "fonti": [],
@@ -11162,7 +11192,9 @@
   },
   "MIPC170001": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIPC05000V": {
    "fonti": [
@@ -11184,7 +11216,9 @@
   },
   "MIIS05400X": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIPS01000G": {
    "fonti": [
@@ -11321,7 +11355,9 @@
   },
   "MIMM11300B": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS03600A": {
    "fonti": [],
@@ -11337,13 +11373,15 @@
   },
   "MIIC8E7007": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8E900V": {
-   "fonti": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCssOrw4bigLoVw5ABwqAJWw%3d%3d"
-   ],
-   "errori": []
+   "fonti": [],
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS003003": {
    "fonti": [],
@@ -11434,7 +11472,9 @@
   },
   "MITD330007": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MITD450009": {
    "fonti": [
@@ -11473,7 +11513,9 @@
   },
   "MIIC8BG00B": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8DL00N": {
    "fonti": [
@@ -11489,7 +11531,9 @@
   },
   "MIIC8BJ003": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8CC00P": {
    "fonti": [
@@ -11499,7 +11543,9 @@
   },
   "MIIC8BH007": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS01200T": {
    "fonti": [
@@ -11590,7 +11636,9 @@
   },
   "MIIC8AP009": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 503: Service Unavailable"
+   ]
   },
   "MIIC8AS00R": {
    "fonti": [
@@ -11604,7 +11652,9 @@
   },
   "MIIC86900D": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8EH003": {
    "fonti": [],
@@ -11612,13 +11662,13 @@
   },
   "MIIC8AU00C": {
    "fonti": [],
-   "errori": [
-    "home non raggiungibile: HTTP Error 502: Bad Gateway"
-   ]
+   "errori": []
   },
   "MIIC822008": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8EJ008": {
    "fonti": [
@@ -11705,7 +11755,9 @@
   },
   "MIIC8AY00D": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8AX00N": {
    "fonti": [
@@ -11715,7 +11767,9 @@
   },
   "MIIC874001": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS011002": {
    "fonti": [
@@ -11744,7 +11798,9 @@
   },
   "MIIC8A6001": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS10300X": {
    "fonti": [],
@@ -11759,10 +11815,10 @@
    ]
   },
   "MIIC8BF00G": {
-   "fonti": [
-    "https://icmontalcinigorgonzola.edu.it/servizio/interpello/?preview=true"
-   ],
-   "errori": []
+   "fonti": [],
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MITF21000B": {
    "fonti": [],
@@ -11866,7 +11922,9 @@
   },
   "MIIC8FR00D": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS09100V": {
    "fonti": [],
@@ -11890,7 +11948,9 @@
   },
   "MIIC858003": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8CK007": {
    "fonti": [
@@ -11912,7 +11972,9 @@
   },
   "MIIC89800D": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC89700N": {
    "fonti": [],
@@ -11999,11 +12061,15 @@
   },
   "MIIC8F300E": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8D800C": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8D700L": {
    "fonti": [],
@@ -12201,7 +12267,9 @@
   },
   "MIIC87600L": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8FC00E": {
    "fonti": [
@@ -12243,7 +12311,9 @@
   },
   "MIIC8FA00V": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIS037006": {
    "fonti": [
@@ -12359,10 +12429,10 @@
    "errori": []
   },
   "MIIC8C800T": {
-   "fonti": [
-    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRvDlgHCoAlV"
-   ],
-   "errori": []
+   "fonti": [],
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8A0002": {
    "fonti": [],
@@ -12433,7 +12503,9 @@
   },
   "MIIC8B2008": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC836006": {
    "fonti": [
@@ -12443,7 +12515,9 @@
   },
   "MIIC8B3004": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC873005": {
    "fonti": [],
@@ -12463,7 +12537,9 @@
   },
   "MIIC8DK00T": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   },
   "MIIC8B000L": {
    "fonti": [
@@ -12489,7 +12565,9 @@
   },
   "MIIC8A300D": {
    "fonti": [],
-   "errori": []
+   "errori": [
+    "home non raggiungibile: HTTP Error 403: Forbidden"
+   ]
   }
  }
 }
