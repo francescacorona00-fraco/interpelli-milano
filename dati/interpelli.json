@@ -10659,6 +10659,78 @@
    "pubblicato": "",
    "letto": true,
    "trovato_il": "2026-12-29"
+  },
+  {
+   "codice_scuola": "MIIC8CS002",
+   "scuola": "Ic Don Orione",
+   "comune": "Milano",
+   "titolo": "1902 | 29/12/2026 10:50 N.Prot.: 0004835 | 2026/2027 | 1 | DOCENTE | INTERPELLO per supplenza al 30/06/2027– Scuola primaria ADEE ANNO SCOLASTICO 2026/2027 | 29/12/2026 11:00 30/12/2026 12:00",
+   "url": "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4bFoRLDmAHCoAlR",
+   "classi_per_te": [],
+   "scadenza": "",
+   "pubblicato": "",
+   "letto": true,
+   "trovato_il": "2026-12-30"
+  },
+  {
+   "codice_scuola": "MIIC8FE006",
+   "scuola": "Istituto Comprensivo Di Binasco",
+   "comune": "Binasco",
+   "titolo": "07_interpello_primaria_sostegno_2026-2027.pdf.pades",
+   "url": "https://www.istitutocomprensivobinasco.edu.it/wp-content/uploads/2024/09/07_interpello_primaria_sostegno_2026-2027.pdf.pades_.pdf",
+   "classi_per_te": [],
+   "scadenza": "2027-01-04",
+   "pubblicato": "2024-09-01",
+   "letto": true,
+   "trovato_il": "2026-12-30"
+  },
+  {
+   "codice_scuola": "MIIC8D5001",
+   "scuola": "Ic Via Viquarterio",
+   "comune": "Pieve Emanuele",
+   "titolo": "timbro INTERPELLO 28 dicembre 2026 POSTO SOSTEGNO ...",
+   "url": "https://www.icviquarterio.edu.it/wp-content/uploads/2026/04/timbro_INTERPELLO-28-dicembre-2026-POSTO-SOSTEGNO-INFANZIA-1.pdf",
+   "classi_per_te": [],
+   "scadenza": "2026-12-30",
+   "pubblicato": "2026-04-01",
+   "letto": true,
+   "trovato_il": "2026-12-30"
+  },
+  {
+   "codice_scuola": "MIIC8FF002",
+   "scuola": "I.C. Tommaso Grossi",
+   "comune": "Rho",
+   "titolo": "https://www.icgrossirho.edu.it/public/files/Interpello_PRIMARIA_posto_comune_24h_primaria_dal_07.01.27_al_29.05.27.PDF",
+   "url": "https://www.icgrossirho.edu.it/public/files/Interpello_PRIMARIA_posto_comune_24h_primaria_dal_07.01.27_al_29.05.27.PDF",
+   "classi_per_te": [],
+   "scadenza": "2026-12-30",
+   "pubblicato": "2027-01-07",
+   "letto": true,
+   "trovato_il": "2026-12-30"
+  },
+  {
+   "codice_scuola": "MIIC8BN004",
+   "scuola": "Ic Leonardo Da Vinci",
+   "comune": "Settala",
+   "titolo": "_INTERPELLO DISPONIBILITA' INFANZA SOSTEGNO 29.12.2026.pdf",
+   "url": "https://icsettalarodano.edu.it/sito-download-file/5306/all",
+   "classi_per_te": [],
+   "scadenza": "2027-01-04",
+   "pubblicato": "2026-12-29",
+   "letto": true,
+   "trovato_il": "2026-12-30"
+  },
+  {
+   "codice_scuola": "MIIC8BN004",
+   "scuola": "Ic Leonardo Da Vinci",
+   "comune": "Settala",
+   "titolo": "Interpello per disponibilita docenza scuola primaria 29.12.26.pdf",
+   "url": "https://icsettalarodano.edu.it/sito-download-file/5305/all",
+   "classi_per_te": [],
+   "scadenza": "2027-01-04",
+   "pubblicato": "2026-12-29",
+   "letto": true,
+   "trovato_il": "2026-12-30"
   }
  ],
  "fonti": {
@@ -11915,9 +11987,7 @@
    "errori": []
   },
   "MIIC8FQ00N": {
-   "fonti": [
-    "https://icscarlofontana.edu.it/category/interpelli/"
-   ],
+   "fonti": [],
    "errori": []
   },
   "MIIC8FR00D": {
