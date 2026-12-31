@@ -10731,6 +10731,18 @@
    "pubblicato": "2026-12-29",
    "letto": true,
    "trovato_il": "2026-12-30"
+  },
+  {
+   "codice_scuola": "MIIC8CK007",
+   "scuola": "Ic Basiano",
+   "comune": "Masate",
+   "titolo": "timbro protocollo interpello per supplenza n. 2 posti sostegno primaria 30 06 2027.pdf.pades 402 kb",
+   "url": "https://www.icbasiano.edu.it/assets/files/3d479722-ff96-4cb4-89a4-ebee3d819222/",
+   "classi_per_te": [],
+   "scadenza": "2027-01-04",
+   "pubblicato": "2027-06-30",
+   "letto": true,
+   "trovato_il": "2026-12-31"
   }
  ],
  "fonti": {
@@ -11483,7 +11495,9 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4XigJkUw5cBwqAJWg%3d%3d"
    ],
-   "errori": []
+   "errori": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4XigJkUw5cBwqAJWg%3d%3d: The read operation timed out"
+   ]
   },
   "MIIC860003": {
    "fonti": [],
@@ -11528,7 +11542,9 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOpw4LFoRDDmAHCoAlR"
    ],
-   "errori": []
+   "errori": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtcOpw4LFoRDDmAHCoAlR: The read operation timed out"
+   ]
   },
   "MIIC8A800L": {
    "fonti": [],
@@ -11581,7 +11597,9 @@
     "https://www.icrlmontalcini.edu.it/interpelli-a-s-2024-25/",
     "https://www.icrlmontalcini.edu.it/interpelli-a-s-2026-27/"
    ],
-   "errori": []
+   "errori": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw43ihKIXw5QBwqAJVQ%3d%3d: HTTP Error 522: <none>"
+   ]
   },
   "MIIC8BG00B": {
    "fonti": [],
@@ -11662,7 +11680,9 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HigJkaw5ABwqAJUA%3d%3d"
    ],
-   "errori": []
+   "errori": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43CssOqw4HigJkaw5ABwqAJUA%3d%3d: HTTP Error 522: <none>"
+   ]
   },
   "MIIC8ET00X": {
    "fonti": [
@@ -11716,7 +11736,9 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRTDlAHCoAlT"
    ],
-   "errori": []
+   "errori": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4TCnRTDlAHCoAlT: HTTP Error 522: <none>"
+   ]
   },
   "MITF270003": {
    "fonti": [],
@@ -11753,7 +11775,9 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4fLnBDDkAHCoAlV"
    ],
-   "errori": []
+   "errori": [
+    "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w43Ct8Orw4fLnBDDkAHCoAlV: HTTP Error 522: <none>"
+   ]
   },
   "MIIC85600B": {
    "fonti": [],
@@ -11784,8 +11808,6 @@
    "fonti": [
     "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCscOuw4HFkxXDlQHCoAlU",
     "https://www.icsviadavinci.edu.it/interpello-di-individuazione-personale-docente-a-tempo-determinato-scuola-secondaria-montessori-a-s-2026-2027/",
-    "https://www.icsviadavinci.edu.it/interpello-posto-comune-infanzia/",
-    "https://www.icsviadavinci.edu.it/interpello-primaria/",
     "https://www.icsviadavinci.edu.it/secondo-interpello-di-individuazione-personale-docente-a-tempo-determinato-scuola-secondaria-montessori-a-s-2026-2027/"
    ],
    "errori": []
@@ -11987,7 +12009,9 @@
    "errori": []
   },
   "MIIC8FQ00N": {
-   "fonti": [],
+   "fonti": [
+    "https://icscarlofontana.edu.it/category/interpelli/"
+   ],
    "errori": []
   },
   "MIIC8FR00D": {
@@ -12024,8 +12048,8 @@
   },
   "MIIC8CK007": {
    "fonti": [
+    "https://www.icbasiano.edu.it/notizia/-interpello-per-supplenza-n-1-posto-sostegno-primaria-30-06-2027-24-ore-supplenza-n-1-posto-sostegno-primaria-30-06-2027-12-ore-249/",
     "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-di-n-1-posto-di-insegnamento-su-posto-comune-alla-scuola-primaria-per-24-ore-settimanali-dal-09122026-al-22122026-247/",
-    "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-n-1-ore-8-di-insegnamento-posto-comune-e-24-ore-sostegno-primaria-227/",
     "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-n-1-posto-ore-25-posto-comune-scuola-infanzia-al-01122026-237/",
     "https://www.icbasiano.edu.it/notizia/interpello-per-supplenza-n-1-posto-sostegno-infanzia-al-19112026-238/",
     "https://www.icbasiano.edu.it/notizia/servizi-web-interpello-interpello-per-supplenza-n-1-posto-comune-scuola-infanzia-dal-11-12-2026-al-15-02-2027-248/"
